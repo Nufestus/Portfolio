@@ -20,7 +20,7 @@ export default function Home() {
       <div className="site-shell">
         <header className="header">
           <a className="wordmark" href="#" aria-label="Ahmed Ammisse, home">
-            aa<span>.</span>
+            Ahmed Ammisse
           </a>
           <nav aria-label="Main navigation">
             <a href="#work">Work</a>

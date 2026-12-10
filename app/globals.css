@@ -112,21 +112,18 @@ em {
 }
 .wordmark {
   font-family: var(--font-instrument), Georgia, serif;
-  font-size: 39px;
+  font-size: 30px;
   line-height: 1;
-  letter-spacing: -4px;
+  letter-spacing: -0.6px;
+  white-space: nowrap;
   min-height: 44px;
   display: flex;
   align-items: center;
 }
-.wordmark span {
-  color: var(--accent);
-  margin-left: 2px;
-}
 .header nav {
   display: flex;
   gap: 35px;
-  margin-left: 83px;
+  margin-left: 0;
 }
 .header nav a {
   font-size: 12px;
@@ -1008,14 +1005,17 @@ a:hover > .arrow {
     padding: 0 23px;
   }
   .header {
-    height: 83px;
-    gap: 14px;
+    height: auto;
+    flex-wrap: wrap;
+    gap: 4px;
+    padding: 16px 0 10px;
   }
   .wordmark {
-    font-size: 35px;
+    font-size: 28px;
+    width: 100%;
   }
   .header nav {
-    gap: 19px;
+    gap: 25px;
   }
   .header nav a {
     font-size: 11px;
