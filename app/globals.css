@@ -1295,3 +1295,58 @@ a:hover > .arrow {
     transition: none !important;
   }
 }
+
+.support-art {
+  display: grid;
+  place-items: center;
+  background: var(--bg-surface);
+}
+.support-preview {
+  width: 82%;
+  padding: 13px 15px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+  background: var(--bg-canvas);
+  color: var(--text-muted);
+  font-family: var(--font-jetbrains), monospace;
+}
+.support-preview-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+.support-preview-heading > span {
+  font-family: var(--font-instrument), Georgia, serif;
+  color: var(--text-primary);
+  font-size: 23px;
+  line-height: 1;
+}
+.support-preview-heading small {
+  font-size: 6px;
+  letter-spacing: 0.08em;
+}
+.support-order {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 11px 0;
+  font-size: 7px;
+}
+.support-message {
+  font-size: 7px;
+  line-height: 1.6;
+}
+.support-message-line {
+  height: 3px;
+  margin-top: 7px;
+  width: 85%;
+  background: var(--border-subtle);
+}
+.support-message-line.short {
+  width: 56%;
+}
+.support-art .art-caption {
+  color: var(--text-muted);
+}

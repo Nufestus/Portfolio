@@ -1,6 +1,30 @@
 export const projects = [
   {
     number: "01",
+    title: "AI Support Desk",
+    category: "FULL-STACK CUSTOMER SUPPORT",
+    date: "December 2026",
+    status: "Completed",
+    description:
+      "Order information and support conversations in one place. A customer support application with an authenticated dashboard and persistent chat history.",
+    stack: ["Next.js", "Express", "PostgreSQL", "Prisma", "Docker"],
+    outcome:
+      "Connected account authentication, order browsing, and saved conversations across the frontend and API.",
+    problem:
+      "Customers need a clear view of their orders and a place to ask for help. The project brings those workflows into one customer support interface, branded Relay.",
+    ownership:
+      "I built the Next.js interface and Express API, including cookie-based authentication, user-scoped order access, and conversation and message persistence with Prisma and PostgreSQL.",
+    architecture: [
+      "Next.js / Nginx",
+      "Express REST API",
+      "Prisma / PostgreSQL",
+    ],
+    note: "Docker Compose connects the frontend, API, reverse proxy, and database. The chat workflow stores messages and conversation history, while backend validation and ownership checks control access to each user's data.",
+    href: "https://github.com/Nufestus/AI-Support-Desk",
+    kind: "support",
+  },
+  {
+    number: "02",
     title: "PitchMate",
     category: "FULL-STACK APPLICATION",
     date: "2026 — Present",
@@ -23,7 +47,7 @@ export const projects = [
     kind: "pitch",
   },
   {
-    number: "02",
+    number: "03",
     title: "Inception",
     category: "INFRASTRUCTURE",
     date: "June 2026",
@@ -42,7 +66,7 @@ export const projects = [
     kind: "containers",
   },
   {
-    number: "03",
+    number: "04",
     title: "ft_irc",
     category: "NETWORK PROGRAMMING",
     date: "June 2026",
@@ -61,7 +85,7 @@ export const projects = [
     kind: "terminal",
   },
   {
-    number: "04",
+    number: "05",
     title: "minishell",
     category: "SYSTEMS PROGRAMMING",
     date: "April 2025",

@@ -108,12 +108,10 @@ export default function Home() {
                       </div>
                       <h3>
                         {project.title}
-                        {project.status === "In development" && (
-                          <span className="project-status">
-                            <span />
-                            In development
-                          </span>
-                        )}
+                        <span className="project-status">
+                          <span />
+                          {project.status}
+                        </span>
                       </h3>
                       <p className="project-description">
                         {project.description}
@@ -144,6 +142,16 @@ export default function Home() {
                           <p>{project.note}</p>
                           <h4>Outcome</h4>
                           <p>{project.outcome}</p>
+                          {"href" in project && (
+                            <a
+                              className="text-link"
+                              href={project.href}
+                              target="_blank"
+                              rel="noreferrer"
+                            >
+                              View source on GitHub <Arrow />
+                            </a>
+                          )}
                         </div>
                       </details>
                     </div>

@@ -1,4 +1,25 @@
 export function ProjectArt({ kind }: { kind: string }) {
+  if (kind === "support")
+    return (
+      <div className="project-art support-art" aria-hidden="true">
+        <div className="support-preview">
+          <div className="support-preview-heading">
+            <span>relay.</span>
+            <small>SUPPORT DESK</small>
+          </div>
+          <div className="support-order">
+            <span>ORDER #042</span>
+            <span>SHIPPED</span>
+          </div>
+          <div className="support-message">Your order. Your conversation.</div>
+          <div className="support-message-line" />
+          <div className="support-message-line short" />
+        </div>
+        <span className="art-caption">
+          CUSTOMER SUPPORT / CONNECTED WORKFLOWS
+        </span>
+      </div>
+    );
   if (kind === "pitch")
     return (
       <div className="project-art pitch-art" aria-hidden="true">

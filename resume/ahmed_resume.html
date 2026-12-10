@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Ahmed Ammisse — Resume</title>
+    <style>
+      @page {
+        size: letter;
+        margin: 0.35in 0.45in;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        color: #1c1917;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 9pt;
+        line-height: 1.3;
+      }
+      header {
+        text-align: center;
+        margin-bottom: 10px;
+      }
+      h1 {
+        margin: 0 0 3px;
+        font-size: 24pt;
+        font-weight: 600;
+        letter-spacing: -0.6px;
+      }
+      header p {
+        margin: 2px 0;
+      }
+      a {
+        color: inherit;
+        text-decoration: underline;
+        text-underline-offset: 2px;
+      }
+      h2 {
+        margin: 10px 0 6px;
+        padding-bottom: 3px;
+        border-bottom: 1px solid #78716c;
+        font-size: 10pt;
+        text-transform: uppercase;
+        letter-spacing: 0.7px;
+      }
+      p {
+        margin: 0;
+      }
+      article {
+        margin-top: 7px;
+        break-inside: avoid;
+      }
+      .entry-heading {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 12px;
+      }
+      h3 {
+        margin: 0;
+        font-size: 9.5pt;
+      }
+      .date {
+        white-space: nowrap;
+        font-size: 8.5pt;
+      }
+      .stack {
+        margin: 1px 0 3px;
+        font-size: 8.2pt;
+        font-style: italic;
+        color: #44403c;
+      }
+      ul {
+        margin: 2px 0 0;
+        padding-left: 15px;
+      }
+      li {
+        margin: 2px 0;
+      }
+      .skills p {
+        margin: 2px 0;
+      }
+      .education p {
+        margin-top: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Ahmed Ammisse</h1>
+      <p>
+        Software Engineering Student | Seeking Internship or Junior Developer
+        Role
+      </p>
+      <p>
+        +212 606616084 ·
+        <a href="mailto:ahmmadammisse@gmail.com">ahmmadammisse@gmail.com</a> ·
+        <a href="https://www.linkedin.com/in/ammisse/"
+          >linkedin.com/in/ammisse</a
+        >
+      </p>
+      <p>Casablanca / Agadir / Rabat, Morocco</p>
+    </header>
+    <section>
+      <h2>Summary</h2>
+      <p>
+        1337 computer science student building full-stack web applications and
+        systems software. Hands-on experience with React, Next.js, Express,
+        PostgreSQL, and Docker, alongside C/C++ projects involving command
+        parsing, process execution, and network programming. Interested in
+        understanding how software works from interface to infrastructure.
+      </p>
+    </section>
+    <section>
+      <h2>Projects</h2>
+      <article>
+        <div class="entry-heading">
+          <h3>AI Support Desk (Relay)</h3>
+          <span class="date">Completed · December 2026</span>
+        </div>
+        <p class="stack">
+          Next.js, React, TypeScript, Express, PostgreSQL, Prisma, Docker, Nginx
+          · <a href="https://github.com/Nufestus/AI-Support-Desk">GitHub</a>
+        </p>
+        <ul>
+          <li>
+            Built a full-stack customer support application connecting account
+            authentication, an orders dashboard, and persistent support
+            conversations.
+          </li>
+          <li>
+            Implemented cookie-based sessions, password hashing, request
+            validation, and user-scoped access to orders and conversations
+            through an Express REST API.
+          </li>
+          <li>
+            Integrated Prisma/PostgreSQL data persistence and a Docker Compose
+            stack with frontend, backend, database, and Nginx reverse proxy
+            services.
+          </li>
+        </ul>
+      </article>
+      <article>
+        <div class="entry-heading">
+          <h3>PitchMate</h3>
+          <span class="date">2026 — Present</span>
+        </div>
+        <p class="stack">
+          React, Next.js, Node.js, Express, Prisma, PostgreSQL, REST APIs
+        </p>
+        <ul>
+          <li>
+            Developing a platform that matches amateur football teams to
+            organize games; own team creation, management, memberships, and
+            friendship features across frontend and backend.
+          </li>
+          <li>
+            Designed Prisma models and PostgreSQL relationships for teams,
+            members, invitations, and friendships, connecting database logic to
+            API services and frontend workflows.
+          </li>
+        </ul>
+      </article>
+      <article>
+        <div class="entry-heading">
+          <h3>Inception</h3>
+          <span class="date">June 2026</span>
+        </div>
+        <p class="stack">Docker, Docker Compose, Linux</p>
+        <ul>
+          <li>
+            Independently built a complete multi-container environment,
+            configuring service communication and integrating containers into a
+            working, unified stack.
+          </li>
+        </ul>
+      </article>
+      <article>
+        <div class="entry-heading">
+          <h3>ft_irc</h3>
+          <span class="date">June 2026 · Khouribga, Morocco</span>
+        </div>
+        <p class="stack">
+          Project Contributor · C++, Sockets, Network Programming
+        </p>
+        <ul>
+          <li>
+            Built an IRC server with two teammates; owned server-side
+            implementation, sockets, and core networking behavior.
+          </li>
+          <li>
+            Collaborated on project structure, debugging, and testing to improve
+            stability; troubleshooting contributed to a 40% reduction in
+            received bug reports.
+          </li>
+        </ul>
+      </article>
+      <article>
+        <div class="entry-heading">
+          <h3>minishell</h3>
+          <span class="date">April 2025 · Khouribga, Morocco</span>
+        </div>
+        <p class="stack">Project Contributor · C, Unix, Process Management</p>
+        <ul>
+          <li>
+            Developed a shell reproducing core command-line behavior, handling
+            command parsing and execution flow to run commands and manage shell
+            operations.
+          </li>
+        </ul>
+      </article>
+    </section>
+    <section class="education">
+      <h2>Education</h2>
+      <div class="entry-heading">
+        <h3>1337 Khouribga</h3>
+        <span class="date">November 2024 — Present</span>
+      </div>
+      <p>Computer Science · Khouribga, Morocco</p>
+    </section>
+    <section class="skills">
+      <h2>Technical Skills</h2>
+      <p>
+        <strong>Languages:</strong> JavaScript, TypeScript, C++, C, Bash,
+        HTML/CSS
+      </p>
+      <p>
+        <strong>Frameworks &amp; Runtime:</strong> React, Next.js, Express,
+        Node.js
+      </p>
+      <p><strong>Database &amp; ORM:</strong> PostgreSQL, Prisma</p>
+      <p>
+        <strong>Tools &amp; Systems:</strong> Git, Docker, Docker Compose,
+        Nginx, Linux, Unix
+      </p>
+      <p>
+        <strong>Other:</strong> REST APIs, problem-solving, network programming
+      </p>
+    </section>
+    <section>
+      <h2>Languages &amp; Interests</h2>
+      <p>
+        <strong>Arabic:</strong> Fluent · <strong>English:</strong> Speaking and
+        writing · <strong>French:</strong> Speaking and writing
+      </p>
+      <p>
+        <strong>Interests:</strong> Sustainable technology, responsible
+        innovation, programming languages, and systems.
+      </p>
+    </section>
+  </body>
+</html>
