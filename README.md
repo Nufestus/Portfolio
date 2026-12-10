@@ -1,0 +1,63 @@
+# Ahmed Ammisse
+
+Software engineering student at **1337 Khouribga**, seeking an **internship or junior developer role** in Morocco.
+
+I build web applications and systems projects to understand how software works at every layer—from React interfaces and relational data models to sockets, processes, and containerized services. My interests include programming languages, problem-solving, and sustainable technology.
+
+## Education
+
+**1337 Khouribga — Computer Science**  
+November 2024 — Present · Khouribga, Morocco
+
+## Projects
+
+### PitchMate
+
+**2026 — Present · React, Next.js, Node.js, Express, Prisma, PostgreSQL, REST APIs**
+
+A full-stack platform that connects amateur football teams to organize games.
+
+- Own end-to-end development of team creation, team management, memberships, and friendships across the frontend and backend.
+- Design Prisma data models and PostgreSQL relationships for teams, members, invitations, and friendships.
+- Connect database logic to backend services and frontend workflows.
+
+### Inception
+
+**June 2026 · Docker, Docker Compose, Linux**
+
+Independently built a complete multi-container environment, configuring communication between service containers and ensuring the stack operated as a unified system.
+
+### ft_irc
+
+**June 2026 · C++, Sockets, Network Programming**
+
+Built an IRC server with two teammates, owning the server-side implementation and core socket behavior. Collaborated on project structure, debugging, and testing to improve stability across core use cases.
+
+### minishell
+
+**April 2025 · C, Unix, Command Parsing, Process Management**
+
+Developed a shell that reproduces core command-line behavior. Handled command parsing and implemented execution flow to run commands and manage shell operations.
+
+## Technical Skills
+
+| Area | Technologies |
+| --- | --- |
+| Languages | JavaScript, TypeScript, C++, C, Bash, HTML/CSS |
+| Frameworks & runtime | React, Next.js, Express, Node.js |
+| Database & ORM | PostgreSQL, Prisma |
+| Tools & systems | Git, Docker, Linux, Unix |
+| Core skills | REST APIs, problem-solving, systems programming |
+
+## Languages
+
+- **Arabic:** Fluent
+- **English:** Speaking and writing
+- **French:** Speaking and writing
+
+## Contact
+
+- **Email:** [ahmmadammisse@gmail.com](mailto:ahmmadammisse@gmail.com)
+- **LinkedIn:** [linkedin.com/in/ammisse](https://www.linkedin.com/in/ammisse/)
+- **Location:** Casablanca / Agadir / Rabat, Morocco
+- **Resume:** [View my resume](public/ahmed_resume.pdf)
