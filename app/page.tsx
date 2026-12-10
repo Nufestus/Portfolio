@@ -1,4 +1,3 @@
-import { ThemeToggle } from "@/components/theme-toggle";
 import { Reveal } from "@/components/reveal";
 import { SystemArt } from "@/components/system-art";
 import { ProjectArt } from "@/components/project-art";
@@ -30,10 +29,7 @@ export default function Home() {
               Contact <Arrow />
             </a>
           </nav>
-          <div className="header-tools">
-            <span className="location">BASED IN MOROCCO</span>
-            <ThemeToggle />
-          </div>
+          <span className="location">BASED IN MOROCCO</span>
         </header>
         <main id="main">
           <section className="hero" aria-labelledby="hero-title">

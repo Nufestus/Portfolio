@@ -6,8 +6,8 @@ export default function Image() {
   return new ImageResponse(
     <div
       style={{
-        background: "#faf8f5",
-        color: "#1c1917",
+        background: "#141210",
+        color: "#f5f2eb",
         padding: "75px 85px",
         width: "100%",
         height: "100%",
@@ -34,10 +34,10 @@ export default function Image() {
       <div
         style={{
           display: "flex",
-          borderTop: "1px solid #e7e2d8",
+          borderTop: "1px solid #2e2a25",
           paddingTop: 25,
           fontSize: 19,
-          color: "#57534e",
+          color: "#a8a29e",
         }}
       >
         FULL-STACK DEVELOPMENT · SYSTEMS THINKING · MOROCCO

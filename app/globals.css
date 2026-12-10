@@ -1,16 +1,6 @@
 @import "tailwindcss";
 
 :root {
-  --bg-canvas: #faf8f5;
-  --bg-surface: #f2efe9;
-  --text-primary: #1c1917;
-  --text-muted: #57534e;
-  --border-subtle: #e7e2d8;
-  --accent: #c2410c;
-  --art-ink: #696458;
-  --status: #506149;
-}
-.dark {
   --bg-canvas: #141210;
   --bg-surface: #1e1b18;
   --text-primary: #f5f2eb;
@@ -169,11 +159,6 @@ em {
 .footer a:hover:after {
   transform: scaleX(1);
 }
-.header-tools {
-  display: flex;
-  align-items: center;
-  gap: 22px;
-}
 .location,
 .eyebrow,
 .project-meta,
@@ -193,19 +178,6 @@ em {
   font-size: 9px;
   letter-spacing: 0.08em;
   color: var(--text-muted);
-}
-.theme-toggle {
-  width: 44px;
-  height: 44px;
-  display: grid;
-  place-items: center;
-  border: 1px solid var(--border-subtle);
-  border-radius: 50%;
-  background: transparent;
-  color: var(--text-primary);
-}
-.theme-toggle:hover {
-  background: var(--bg-surface);
 }
 .hero {
   position: relative;
@@ -1047,13 +1019,6 @@ a:hover > .arrow {
   }
   .header nav a {
     font-size: 11px;
-  }
-  .header-tools {
-    gap: 0;
-  }
-  .theme-toggle {
-    width: 44px;
-    height: 44px;
   }
   .hero {
     padding-top: 49px;
