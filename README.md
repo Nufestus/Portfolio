@@ -1,8 +1,8 @@
 # Ahmed Ammisse
 
-Software engineering student at **1337 Khouribga**, seeking an **internship or junior developer role** in Morocco.
+**AI Software Engineer** and computer science student at **1337 Khouribga**, seeking an **internship or junior engineering role** in Morocco.
 
-I build web applications and systems projects to understand how software works at every layer—from React interfaces and relational data models to sockets, processes, and containerized services. My interests include programming languages, problem-solving, and sustainable technology.
+I build full-stack applications and RAG document pipelines, connecting user interfaces, APIs, and company knowledge. My work also includes systems projects involving sockets, processes, and containerized services. I’m continuing to deepen my AI engineering skills alongside programming languages, problem-solving, and sustainable technology.
 
 ## Education
 
@@ -66,6 +66,7 @@ Developed a shell that reproduces core command-line behavior. Handled command pa
 
 | Area                 | Technologies                                    |
 | -------------------- | ----------------------------------------------- |
+| AI & RAG             | Retrieval-augmented generation, document loading, tokenization, chunking |
 | Languages            | JavaScript, TypeScript, C++, C, Bash, HTML/CSS  |
 | Frameworks & runtime | React, Next.js, Express, Node.js                |
 | Database & ORM       | PostgreSQL, Prisma                              |

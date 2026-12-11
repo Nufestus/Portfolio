@@ -1,5 +1,5 @@
 import { ImageResponse } from "next/og";
-export const alt = "Ahmed Ammisse — Full-Stack Software Engineer";
+export const alt = "Ahmed Ammisse — AI Software Engineer";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 export default function Image() {
@@ -29,7 +29,7 @@ export default function Image() {
           letterSpacing: -5,
         }}
       >
-        <span>Full-Stack</span>
+        <span>AI</span>
         <span>Software Engineer.</span>
       </div>
       <div
@@ -41,7 +41,7 @@ export default function Image() {
           fontSize: 20,
         }}
       >
-        Applications · APIs · Systems · Infrastructure
+        RAG · Applications · APIs · Systems
       </div>
     </div>,
     size,

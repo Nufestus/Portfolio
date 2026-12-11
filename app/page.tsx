@@ -13,15 +13,15 @@ export default function Home() {
         <div className="hero-copy">
           <p className="hero-name">Ahmed Ammisse</p>
           <h1 id="hero-title">
-            Full-Stack
+            AI
             <br />
             Software
             <br />
             <span>Engineer.</span>
           </h1>
           <p className="hero-description">
-            I build full-stack applications, from user interfaces and APIs to
-            databases and deployment.
+            I build full-stack applications and RAG document pipelines,
+            connecting user interfaces, APIs, and company knowledge.
           </p>
           <a className="line-link hero-link" href="#work">
             Selected work <span aria-hidden="true">↓</span>
@@ -183,8 +183,9 @@ export default function Home() {
           </div>
           <div className="about-content">
             <p className="about-lead">
-              I’m Ahmed, a software engineering student at 1337 in Morocco. I’m
-              interested in how applications work, all the way through.
+              I’m Ahmed, an AI software engineer and computer science student at
+              1337 in Morocco. My work combines full-stack development with
+              retrieval-augmented generation (RAG).
             </p>
             <p>
               My work moves between web applications and lower-level systems:
@@ -198,6 +199,10 @@ export default function Home() {
               interested in sustainable technology and responsible innovation.
             </p>
             <dl className="expertise">
+              <div>
+                <dt>AI &amp; RAG</dt>
+                <dd>Document loading, tokenization, chunking, RAG pipelines</dd>
+              </div>
               <div>
                 <dt>Frontend</dt>
                 <dd>React, Next.js, TypeScript, JavaScript</dd>

@@ -24,15 +24,15 @@ export const metadata: Metadata = {
         : "http://localhost:3000",
   ),
   title: {
-    default: "Ahmed Ammisse — Full-Stack Software Engineer",
+    default: "Ahmed Ammisse — AI Software Engineer",
     template: "%s — Ahmed Ammisse",
   },
   description:
-    "Full-stack software engineer and 1337 student in Morocco. Applications, APIs, databases, systems programming, and deployment infrastructure.",
+    "AI software engineer and 1337 student in Morocco. Full-stack applications, retrieval-augmented generation (RAG), and document loading and chunking.",
   openGraph: {
-    title: "Ahmed Ammisse — Full-Stack Software Engineer",
+    title: "Ahmed Ammisse — AI Software Engineer",
     description:
-      "Selected full-stack applications, graphics, and systems projects. Based in Morocco.",
+      "AI and RAG document pipelines, full-stack applications, and systems projects. Based in Morocco.",
     type: "website",
     locale: "en_US",
   },
