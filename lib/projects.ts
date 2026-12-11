@@ -64,23 +64,28 @@ export const projects: Project[] = [
       "Next.js",
       "TypeScript",
       "Express.js",
+      "RAG",
       "Prisma",
       "PostgreSQL",
       "Docker",
       "Nginx",
     ],
     summary:
-      "Order information and support conversations, connected in one customer dashboard.",
+      "Order management and AI support that uses RAG to answer customer questions about policies.",
     contribution:
       "Built the interface, session authentication, user-scoped APIs, and persistent conversation history.",
     overview:
-      "AI Support Desk, branded Relay, brings order browsing and support conversations into one application. The implementation connects a Next.js interface with an Express API and PostgreSQL database.",
+      "AI Support Desk, branded Relay, connects order management with AI support. It uses retrieval-augmented generation (RAG) to ground answers to customer policy questions in relevant documentation. The application combines a Next.js interface with an Express API and PostgreSQL database.",
     source: "https://github.com/Nufestus/AI-Support-Desk",
     visual: "relay",
     sections: [
       {
         title: "A connected customer workflow",
         body: "The interface includes account registration and login, an orders dashboard with search and filters, individual order pages, and conversation history. The browser communicates with the backend through a shared authenticated API client.",
+      },
+      {
+        title: "Policy answers grounded in documentation",
+        body: "The assistant uses retrieval-augmented generation (RAG) to answer customer questions about support policies. Relevant policy documentation is retrieved and supplied to the model, grounding its responses in the application's own information.",
       },
       {
         title: "Sessions and ownership",

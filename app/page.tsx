@@ -99,7 +99,7 @@ export default function Home() {
               </h3>
               <p className="project-type">Customer support application</p>
               <p className="stack-line">
-                Next.js · Express.js · PostgreSQL · Docker
+                Next.js · Express.js · PostgreSQL · RAG · Docker
               </p>
             </div>
             <div>

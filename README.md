@@ -13,12 +13,13 @@ November 2024 — Present · Khouribga, Morocco
 
 ### AI Support Desk (Relay)
 
-**Completed December 2026 · Next.js, React, TypeScript, Express, PostgreSQL, Prisma, Docker, Nginx**
+**Completed December 2026 · Next.js, React, TypeScript, Express, PostgreSQL, Prisma, Docker, Nginx, RAG**
 
-A full-stack customer support application that brings order information and support conversations into one interface.
+A full-stack customer support application that combines order management and support conversations with AI answers to customer policy questions using retrieval-augmented generation (RAG).
 
 - Built cookie-based authentication and user-scoped order and conversation APIs.
 - Connected an orders dashboard and persistent chat history to the Express backend with Prisma and PostgreSQL.
+- Uses RAG to ground answers to customer policy questions in relevant documentation.
 - Organized the frontend, API, database, and reverse proxy with Docker Compose.
 
 [View the project on GitHub](https://github.com/Nufestus/AI-Support-Desk)
