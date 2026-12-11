@@ -33,6 +33,16 @@ A full-stack platform that connects amateur football teams to organize games.
 - Design Prisma data models and PostgreSQL relationships for teams, members, invitations, and friendships.
 - Connect database logic to backend services and frontend workflows.
 
+[View the project repository](https://github.com/anouar-boukhmis/ft_transcendence)
+
+### Fract-ol
+
+**2025 · C, MiniLibX, Complex Numbers**
+
+Built an interactive fractal renderer, mapping mouse coordinates to the complex parameter of a Julia set so the image changes as the cursor moves.
+
+[View the project on GitHub](https://github.com/Nufestus/Fract-ol)
+
 ### Inception
 
 **June 2026 · Docker, Docker Compose, Linux**

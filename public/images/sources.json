@@ -1,0 +1,27 @@
+{
+  "pitchmate-home.webp": {
+    "source": "Imported Pitchmate/apps/frontend application",
+    "repository": "https://github.com/anouar-boukhmis/ft_transcendence",
+    "type": "Actual public homepage screenshot, 2880 × 2000 (2× capture)",
+    "capture": "Temporary copy of the supplied source. Only the anonymous session response was supplied because the backend was not running. No users, teams, or business data were added. Development toolbar hidden."
+  },
+  "relay-login.webp": {
+    "source": "AI-SupportDesk/frontend application",
+    "repository": "https://github.com/Nufestus/AI-Support-Desk",
+    "type": "Cropped screenshot of the actual sign-in page, 1360 × 1080 (2× capture)"
+  },
+  "fractol-recording.gif": {
+    "source": "https://github.com/user-attachments/assets/97285f48-0552-4df3-a458-287957f6c549",
+    "repository": "https://github.com/Nufestus/Fract-ol",
+    "type": "Original application recording linked in the project README"
+  },
+  "fractol-still.webp": {
+    "source": "Middle frame of fractol-recording.gif",
+    "type": "Static preview, 600 × 628"
+  },
+  "chrome-still.webp": {
+    "source": "Rendered frame of the official React Bits LiquidChrome-TS-TW component",
+    "type": "Static fallback for reduced motion, disabled JavaScript, and unavailable WebGL",
+    "license": "../../components/vendor/REACT-BITS-LICENSE.md"
+  }
+}

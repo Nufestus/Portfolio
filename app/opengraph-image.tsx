@@ -1,46 +1,47 @@
 import { ImageResponse } from "next/og";
-export const alt = "Ahmed Ammisse — Good software. From the inside out.";
+export const alt = "Ahmed Ammisse — Full-Stack Software Engineer";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 export default function Image() {
   return new ImageResponse(
     <div
       style={{
-        background: "#141210",
-        color: "#f5f2eb",
-        padding: "75px 85px",
+        background: "#fafbfc",
+        color: "#171a1f",
         width: "100%",
         height: "100%",
         display: "flex",
         flexDirection: "column",
         justifyContent: "space-between",
+        padding: "65px 80px",
+        fontFamily: "sans-serif",
       }}
     >
-      <div style={{ display: "flex", fontSize: 20, letterSpacing: 3 }}>
-        AHMED AMMISSE / SOFTWARE DEVELOPER
+      <div style={{ display: "flex", fontSize: 28, letterSpacing: -1 }}>
+        Ahmed Ammisse.
       </div>
       <div
         style={{
           display: "flex",
           flexDirection: "column",
-          fontSize: 85,
-          fontFamily: "serif",
-          letterSpacing: -4,
+          fontSize: 88,
+          lineHeight: 1.05,
+          letterSpacing: -5,
         }}
       >
-        <span>Good software.</span>
-        <span>From the inside out.</span>
+        <span>Full-Stack</span>
+        <span>Software Engineer.</span>
       </div>
       <div
         style={{
           display: "flex",
-          borderTop: "1px solid #2e2a25",
+          borderTop: "1px solid #dce2e8",
           paddingTop: 25,
-          fontSize: 19,
-          color: "#a8a29e",
+          color: "#355f91",
+          fontSize: 20,
         }}
       >
-        FULL-STACK DEVELOPMENT · SYSTEMS THINKING · MOROCCO
+        Applications · APIs · Systems · Infrastructure
       </div>
     </div>,
     size,

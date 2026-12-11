@@ -1,14 +1,9 @@
 import type { Metadata } from "next";
-import { Instrument_Serif, Inter, JetBrains_Mono } from "next/font/google";
+import { Inter, JetBrains_Mono } from "next/font/google";
+import { SiteHeader } from "@/components/site-header";
+import { SiteFooter } from "@/components/site-footer";
 import "./globals.css";
 
-const serif = Instrument_Serif({
-  subsets: ["latin"],
-  weight: "400",
-  style: ["normal", "italic"],
-  variable: "--font-instrument",
-  display: "swap",
-});
 const sans = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
@@ -28,12 +23,16 @@ export const metadata: Metadata = {
         ? `https://${process.env.VERCEL_URL}`
         : "http://localhost:3000",
   ),
-  title: "Ahmed Ammisse — Full-stack & systems developer",
+  title: {
+    default: "Ahmed Ammisse — Full-Stack Software Engineer",
+    template: "%s — Ahmed Ammisse",
+  },
   description:
-    "Software engineering student at 1337 in Morocco. Building end-to-end web applications, network services, and the systems underneath them.",
+    "Full-stack software engineer and 1337 student in Morocco. Applications, APIs, databases, systems programming, and deployment infrastructure.",
   openGraph: {
-    title: "Ahmed Ammisse — Software, thoughtfully built.",
-    description: "Selected full-stack and systems projects. Based in Morocco.",
+    title: "Ahmed Ammisse — Full-Stack Software Engineer",
+    description:
+      "Selected full-stack applications, graphics, and systems projects. Based in Morocco.",
     type: "website",
     locale: "en_US",
   },
@@ -44,11 +43,15 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html
-      lang="en"
-      className={`${serif.variable} ${sans.variable} ${mono.variable}`}
-    >
-      <body>{children}</body>
+    <html lang="en" className={`${sans.variable} ${mono.variable}`}>
+      <body id="top">
+        <a className="skip-link" href="#main">
+          Skip to content
+        </a>
+        <SiteHeader />
+        <main id="main">{children}</main>
+        <SiteFooter />
+      </body>
     </html>
   );
 }

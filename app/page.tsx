@@ -1,282 +1,258 @@
-import { Reveal } from "@/components/reveal";
-import { SystemArt } from "@/components/system-art";
-import { ProjectArt } from "@/components/project-art";
+import Image from "next/image";
+import Link from "next/link";
+import { ChromeStudy } from "@/components/chrome-study";
 import { projects } from "@/lib/projects";
 
-function Arrow() {
-  return (
-    <span className="arrow" aria-hidden="true">
-      ↗
-    </span>
-  );
-}
-
 export default function Home() {
+  const pitchmate = projects[0];
+  const relay = projects[1];
+  const fractol = projects[2];
   return (
     <>
-      <a className="skip-link" href="#main">
-        Skip to content
-      </a>
-      <div className="site-shell">
-        <header className="header">
-          <a className="wordmark" href="#" aria-label="Ahmed Ammisse, home">
-            Ahmed Ammisse
+      <section className="hero page-width" aria-labelledby="hero-title">
+        <div className="hero-copy">
+          <p className="hero-name">Ahmed Ammisse</p>
+          <h1 id="hero-title">
+            Full-Stack
+            <br />
+            Software
+            <br />
+            <span>Engineer.</span>
+          </h1>
+          <p className="hero-description">
+            I build full-stack applications, from user interfaces and APIs to
+            databases and deployment.
+          </p>
+          <a className="line-link hero-link" href="#work">
+            Selected work <span aria-hidden="true">↓</span>
           </a>
-          <nav aria-label="Main navigation">
-            <a href="#work">Work</a>
-            <a href="#about">About</a>
-            <a href="#contact">
-              Contact <Arrow />
-            </a>
-          </nav>
-          <span className="location">BASED IN MOROCCO</span>
-        </header>
-        <main id="main">
-          <section className="hero" aria-labelledby="hero-title">
-            <div className="hero-copy">
-              <p className="eyebrow introduction">
-                <span className="tiny-line" />
-                AHMED AMMISSE <span className="intro-divider">/</span> SOFTWARE
-                DEVELOPER
-              </p>
-              <h1 id="hero-title">
-                Good software.
-                <br />
-                From the <em>inside out.</em>
-              </h1>
-              <p className="hero-description">
-                I build full-stack applications with a systems mindset.
-                <br className="desktop-break" /> From the interface you see to
-                the infrastructure you don’t.
-              </p>
-              <div className="hero-actions">
-                <a className="button-primary" href="#work">
-                  Explore my work <span aria-hidden="true">↓</span>
-                </a>
-                <a className="text-link" href="/ahmed_resume.pdf" download>
-                  Download résumé <span aria-hidden="true">↓</span>
-                </a>
-              </div>
-              <p className="availability">
-                <span className="status-dot" />
-                Open to internships &amp; junior developer roles
-              </p>
-            </div>
-            <SystemArt />
-            <div className="hero-bottom">
-              <span>FULL-STACK DEVELOPMENT · SYSTEMS THINKING</span>
-              <a href="#work">
-                SCROLL TO EXPLORE <span aria-hidden="true">↓</span>
-              </a>
-            </div>
-          </section>
+        </div>
+        <ChromeStudy />
+      </section>
 
-          <section
-            id="work"
-            className="work-section"
-            aria-labelledby="work-title"
+      <section
+        id="work"
+        className="work-section page-width"
+        aria-labelledby="work-title"
+      >
+        <div className="section-heading">
+          <h2 id="work-title">Selected work</h2>
+          <span className="muted">2025 — 2026</span>
+        </div>
+        <article className="featured-project">
+          <Link
+            className="project-preview pitchmate-preview"
+            href="/work/pitchmate"
+            aria-label="Explore PitchMate, a full-stack football platform"
           >
-            <Reveal>
-              <div className="section-heading">
-                <div>
-                  <p className="eyebrow">01 / SELECTED WORK</p>
-                  <h2 id="work-title">
-                    Built to understand.
-                    <br />
-                    <em>Made to work.</em>
-                  </h2>
-                </div>
-                <p>
-                  A selection of applications, infrastructure,
-                  <br className="desktop-break" /> and the systems beneath them.
+            <Image
+              src="/images/pitchmate-home.webp"
+              alt="PitchMate's actual football platform homepage"
+              width={1440}
+              height={1000}
+              sizes="(max-width: 700px) 100vw, 1200px"
+            />
+          </Link>
+          <div className="project-information">
+            <div>
+              <h3>
+                <Link href="/work/pitchmate">
+                  {pitchmate.title}
+                  <span aria-hidden="true">↗</span>
+                </Link>
+              </h3>
+              <p className="project-type">Full-stack football platform</p>
+              <p className="stack-line">
+                Next.js · Express.js · PostgreSQL · Prisma · Docker
+              </p>
+            </div>
+            <div>
+              <p className="project-summary">{pitchmate.summary}</p>
+              <p className="project-contribution">{pitchmate.contribution}</p>
+              <Link className="line-link" href="/work/pitchmate">
+                Explore the project <span aria-hidden="true">↗</span>
+              </Link>
+            </div>
+          </div>
+        </article>
+        <article className="featured-project relay-project">
+          <Link
+            className="project-preview relay-preview"
+            href="/work/ai-support-desk"
+            aria-label="Explore AI Support Desk"
+          >
+            <Image
+              src="/images/relay-login.webp"
+              alt="The actual Relay customer support application sign-in form"
+              width={680}
+              height={540}
+              sizes="(max-width: 700px) 100vw, 1200px"
+            />
+          </Link>
+          <div className="project-information">
+            <div>
+              <h3>
+                <Link href="/work/ai-support-desk">
+                  {relay.title}
+                  <span aria-hidden="true">↗</span>
+                </Link>
+              </h3>
+              <p className="project-type">Customer support application</p>
+              <p className="stack-line">
+                Next.js · Express.js · PostgreSQL · Docker
+              </p>
+            </div>
+            <div>
+              <p className="project-summary">{relay.summary}</p>
+              <p className="project-contribution">{relay.contribution}</p>
+              <Link className="line-link" href="/work/ai-support-desk">
+                Explore the project <span aria-hidden="true">↗</span>
+              </Link>
+            </div>
+          </div>
+        </article>
+        <article className="fractal-project">
+          <div className="fractal-copy">
+            <p className="project-type">Graphics programming / C</p>
+            <h3>
+              <Link href="/work/fract-ol">
+                Fract-ol <span aria-hidden="true">↗</span>
+              </Link>
+            </h3>
+            <p className="project-summary">{fractol.summary}</p>
+            <p className="project-contribution">{fractol.contribution}</p>
+            <Link className="line-link" href="/work/fract-ol">
+              Watch the application <span aria-hidden="true">↗</span>
+            </Link>
+          </div>
+          <Link
+            href="/work/fract-ol"
+            className="fractal-preview"
+            aria-label="View the original Fract-ol application recording"
+          >
+            <Image
+              src="/images/fractol-still.webp"
+              alt="Julia fractal from the original C and MiniLibX application"
+              width={600}
+              height={628}
+              sizes="(max-width: 700px) 100vw, 550px"
+            />
+          </Link>
+        </article>
+        <div className="systems-heading">
+          <h3>Systems &amp; infrastructure</h3>
+        </div>
+        <div className="systems-index">
+          {projects.slice(3).map((project) => (
+            <article key={project.slug} className="system-row">
+              <div>
+                <h4>
+                  <Link href={`/work/${project.slug}`}>{project.title}</Link>
+                </h4>
+                <p className="stack-line">
+                  {project.stack.slice(0, 3).join(" · ")}
                 </p>
               </div>
-            </Reveal>
-            <div className="project-index">
-              {projects.map((project) => (
-                <Reveal key={project.number}>
-                  <article className="project">
-                    <div className="project-number">{project.number}</div>
-                    <div className="project-copy">
-                      <div className="project-meta">
-                        <span>{project.category}</span>
-                        <span>{project.date}</span>
-                      </div>
-                      <h3>
-                        {project.title}
-                        <span className="project-status">
-                          <span />
-                          {project.status}
-                        </span>
-                      </h3>
-                      <p className="project-description">
-                        {project.description}
-                      </p>
-                      <ul className="stack" aria-label="Technologies">
-                        {project.stack.map((tech) => (
-                          <li key={tech}>{tech}</li>
-                        ))}
-                      </ul>
-                      <details className="project-details">
-                        <summary>
-                          Explore the build{" "}
-                          <span className="details-arrow" aria-hidden="true">
-                            ↗
-                          </span>
-                        </summary>
-                        <div className="detail-content">
-                          <h4>The problem</h4>
-                          <p>{project.problem}</p>
-                          <h4>My contribution</h4>
-                          <p>{project.ownership}</p>
-                          <h4>System architecture</h4>
-                          <ol className="architecture-flow">
-                            {project.architecture.map((step) => (
-                              <li key={step}>{step}</li>
-                            ))}
-                          </ol>
-                          <p>{project.note}</p>
-                          <h4>Outcome</h4>
-                          <p>{project.outcome}</p>
-                          {"href" in project && (
-                            <a
-                              className="text-link"
-                              href={project.href}
-                              target="_blank"
-                              rel="noreferrer"
-                            >
-                              View source on GitHub <Arrow />
-                            </a>
-                          )}
-                        </div>
-                      </details>
-                    </div>
-                    <ProjectArt kind={project.kind} />
-                  </article>
-                </Reveal>
-              ))}
-            </div>
-            <p className="work-footnote">
-              <span aria-hidden="true">↳</span> Different layers. The same
-              curiosity about how things work.
-            </p>
-          </section>
+              <p>{project.summary}</p>
+              <Link
+                className="project-row-link"
+                href={`/work/${project.slug}`}
+                aria-label={`Explore ${project.title}`}
+              >
+                <span>View project</span>
+                <span aria-hidden="true">↗</span>
+              </Link>
+            </article>
+          ))}
+        </div>
+      </section>
 
-          <section
-            id="about"
-            className="about-section"
-            aria-labelledby="about-title"
-          >
-            <Reveal>
-              <div className="about-grid">
-                <div>
-                  <p className="eyebrow">02 / THE PERSON BEHIND THE CODE</p>
-                  <h2 id="about-title">
-                    Curious by nature.
-                    <br />
-                    <em>Engineer by practice.</em>
-                  </h2>
-                  <div className="education-mark">
-                    <span className="school-number">1337</span>
-                    <div>
-                      KHOURIBGA, MOROCCO
-                      <br />
-                      <span>Computer science · 2024 — Present</span>
-                    </div>
-                  </div>
-                </div>
-                <div className="about-copy">
-                  <p>
-                    I’m Ahmed, a software engineering student at 1337. I learn
-                    by building, taking things apart, and understanding what
-                    makes them work.
-                  </p>
-                  <p>
-                    My projects move between web applications and lower-level
-                    systems: connecting a React interface to a relational data
-                    model, writing a shell in C, or getting containers to work
-                    together. I like seeing the whole picture.
-                  </p>
-                  <p>
-                    I’m looking for a team where I can contribute, ask good
-                    questions, and keep growing. I’m also interested in
-                    technology that supports a more sustainable future.
-                  </p>
-                  <div className="languages">
-                    <span>I SPEAK</span>
-                    <p>
-                      Arabic <span>·</span> English <span>·</span> French
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </Reveal>
-          </section>
-
-          <section
-            id="contact"
-            className="contact-section"
-            aria-labelledby="contact-title"
-          >
-            <Reveal>
-              <div className="contact-top">
-                <p className="eyebrow">03 / WHAT’S NEXT?</p>
-                <p className="availability">
-                  <span className="status-dot" />
-                  Let’s build something useful.
-                </p>
-              </div>
-              <div className="contact-grid">
-                <h2 id="contact-title">
-                  Good work starts
-                  <br />
-                  with a <em>conversation.</em>
-                </h2>
-                <div className="contact-copy">
-                  <p>
-                    Have an internship, a junior role,
-                    <br />
-                    or a problem worth solving?
-                  </p>
-                  <a
-                    className="contact-link"
-                    href="mailto:ahmmadammisse@gmail.com"
-                  >
-                    Let’s talk <Arrow />
-                  </a>
-                  <a
-                    className="email-link"
-                    href="mailto:ahmmadammisse@gmail.com"
-                  >
-                    ahmmadammisse@gmail.com
-                  </a>
-                </div>
-              </div>
-            </Reveal>
-          </section>
-        </main>
-        <footer className="footer">
-          <a className="footer-name" href="#">
-            Ahmed Ammisse<span>© 2026</span>
-          </a>
-          <p>Built with care. From Morocco.</p>
+      <section
+        id="about"
+        className="about-section"
+        aria-labelledby="about-title"
+      >
+        <div className="page-width about-grid">
           <div>
+            <h2 id="about-title">About</h2>
+            <p className="education">
+              1337 Khouribga
+              <br />
+              <span>Computer Science · 2024 — Present</span>
+            </p>
+          </div>
+          <div className="about-content">
+            <p className="about-lead">
+              I’m Ahmed, a software engineering student at 1337 in Morocco. I’m
+              interested in how applications work, all the way through.
+            </p>
+            <p>
+              My work moves between web applications and lower-level systems:
+              connecting a React interface to a relational database,
+              implementing a shell in C, or making isolated services work
+              together.
+            </p>
+            <p>
+              I’m looking for an internship or junior engineering role where I
+              can contribute across the stack. Outside of software, I’m
+              interested in sustainable technology and responsible innovation.
+            </p>
+            <dl className="expertise">
+              <div>
+                <dt>Frontend</dt>
+                <dd>React, Next.js, TypeScript, JavaScript</dd>
+              </div>
+              <div>
+                <dt>Backend &amp; data</dt>
+                <dd>Node.js, Express.js, REST APIs, PostgreSQL, Prisma</dd>
+              </div>
+              <div>
+                <dt>Systems</dt>
+                <dd>C, C++, Unix, sockets, process management</dd>
+              </div>
+              <div>
+                <dt>Infrastructure</dt>
+                <dd>Docker, Docker Compose, Linux, Git</dd>
+              </div>
+            </dl>
+            <p className="languages">Arabic · English · French</p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="contact"
+        className="contact-section page-width"
+        aria-labelledby="contact-title"
+      >
+        <h2 id="contact-title">Get in touch.</h2>
+        <div className="contact-content">
+          <a className="email-link" href="mailto:ahmmadammisse@gmail.com">
+            ahmmadammisse@gmail.com <span aria-hidden="true">↗</span>
+          </a>
+          <div className="contact-links">
             <a
+              className="line-link"
+              href="https://github.com/Nufestus"
+              target="_blank"
+              rel="noreferrer"
+            >
+              GitHub <span aria-hidden="true">↗</span>
+            </a>
+            <a
+              className="line-link"
               href="https://www.linkedin.com/in/ammisse/"
               target="_blank"
               rel="noreferrer"
             >
-              LinkedIn <Arrow />
+              LinkedIn <span aria-hidden="true">↗</span>
             </a>
-            <a href="/ahmed_resume.pdf" target="_blank" rel="noreferrer">
-              Résumé <Arrow />
-            </a>
-            <a className="back-top" href="#" aria-label="Back to top">
-              ↑
+            <a className="line-link" href="/ahmed_resume.pdf" download>
+              Download résumé <span aria-hidden="true">↓</span>
             </a>
           </div>
-        </footer>
-      </div>
+        </div>
+      </section>
     </>
   );
 }

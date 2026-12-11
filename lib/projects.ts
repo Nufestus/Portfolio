@@ -1,106 +1,195 @@
-export const projects = [
+export type Project = {
+  slug: string;
+  title: string;
+  category: string;
+  date: string;
+  status: string;
+  stack: string[];
+  summary: string;
+  contribution: string;
+  overview: string;
+  source?: string;
+  visual:
+    "pitch" | "relay" | "fractol" | "infrastructure" | "shell" | "network";
+  sections: { title: string; body: string }[];
+};
+
+export const projects: Project[] = [
   {
-    number: "01",
-    title: "AI Support Desk",
-    category: "FULL-STACK CUSTOMER SUPPORT",
-    date: "December 2026",
-    status: "Completed",
-    description:
-      "Order information and support conversations in one place. A customer support application with an authenticated dashboard and persistent chat history.",
-    stack: ["Next.js", "Express", "PostgreSQL", "Prisma", "Docker"],
-    outcome:
-      "Connected account authentication, order browsing, and saved conversations across the frontend and API.",
-    problem:
-      "Customers need a clear view of their orders and a place to ask for help. The project brings those workflows into one customer support interface, branded Relay.",
-    ownership:
-      "I built the Next.js interface and Express API, including cookie-based authentication, user-scoped order access, and conversation and message persistence with Prisma and PostgreSQL.",
-    architecture: [
-      "Next.js / Nginx",
-      "Express REST API",
-      "Prisma / PostgreSQL",
-    ],
-    note: "Docker Compose connects the frontend, API, reverse proxy, and database. The chat workflow stores messages and conversation history, while backend validation and ownership checks control access to each user's data.",
-    href: "https://github.com/Nufestus/AI-Support-Desk",
-    kind: "support",
-  },
-  {
-    number: "02",
+    slug: "pitchmate",
     title: "PitchMate",
-    category: "FULL-STACK APPLICATION",
+    category: "Full-stack application",
     date: "2026 — Present",
     status: "In development",
-    description:
-      "Less time finding a team. More time on the pitch. A platform connecting amateur football teams and helping them organize games.",
-    stack: ["Next.js", "Express", "Prisma", "PostgreSQL"],
-    outcome:
-      "Team creation, memberships, invitations, and friendships connected from database to interface.",
-    problem:
-      "Organizing amateur football depends on people finding each other and managing teams. PitchMate brings those connected workflows into one application.",
-    ownership:
-      "I own end-to-end development of team creation, team management, memberships, and friendships, spanning the React/Next.js interface and Node.js/Express REST APIs.",
-    architecture: [
-      "React / Next.js",
-      "Express REST API",
-      "Prisma / PostgreSQL",
+    stack: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Express.js",
+      "REST APIs",
+      "PostgreSQL",
+      "Prisma",
+      "Docker",
+      "Docker Compose",
     ],
-    note: "The data model connects teams, members, invitations, and friendships. Backend services expose those relationships to the frontend workflows.",
-    kind: "pitch",
+    summary: "A football platform for managing teams and organizing matches.",
+    contribution:
+      "Frontend interfaces, backend services, and database models for teams, members, invitations, and friendships.",
+    overview:
+      "PitchMate connects amateur football players and teams. My work spans both the Next.js frontend and the Express backend, with a focus on making complete team and social workflows work across the stack.",
+    visual: "pitch",
+    source: "https://github.com/anouar-boukhmis/ft_transcendence",
+    sections: [
+      {
+        title: "From interface to API",
+        body: "I implement the React and Next.js interfaces alongside the Express REST endpoints that support team creation, team management, team memberships, and friendships. Working across both sides lets me connect the actions in the interface directly to application services.",
+      },
+      {
+        title: "Modeling connected data",
+        body: "I design Prisma models and PostgreSQL relationships for teams, members, invitations, and friendships. These relationships form the link between the backend logic and the workflows people use in the application.",
+      },
+      {
+        title: "Running the stack",
+        body: "Docker and Docker Compose coordinate the application environment alongside the Next.js frontend, Express API, Prisma, and PostgreSQL data layer.",
+      },
+    ],
   },
   {
-    number: "03",
+    slug: "ai-support-desk",
+    title: "AI Support Desk",
+    category: "Full-stack application",
+    date: "2026",
+    status: "Completed",
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "Express.js",
+      "Prisma",
+      "PostgreSQL",
+      "Docker",
+      "Nginx",
+    ],
+    summary:
+      "Order information and support conversations, connected in one customer dashboard.",
+    contribution:
+      "Built the interface, session authentication, user-scoped APIs, and persistent conversation history.",
+    overview:
+      "AI Support Desk, branded Relay, brings order browsing and support conversations into one application. The implementation connects a Next.js interface with an Express API and PostgreSQL database.",
+    source: "https://github.com/Nufestus/AI-Support-Desk",
+    visual: "relay",
+    sections: [
+      {
+        title: "A connected customer workflow",
+        body: "The interface includes account registration and login, an orders dashboard with search and filters, individual order pages, and conversation history. The browser communicates with the backend through a shared authenticated API client.",
+      },
+      {
+        title: "Sessions and ownership",
+        body: "The Express API uses HttpOnly session cookies and scrypt password hashing. Requests are validated, and order and conversation access is scoped to the signed-in user. Prisma connects these services to PostgreSQL.",
+      },
+      {
+        title: "Application infrastructure",
+        body: "Docker Compose connects the frontend, backend, PostgreSQL, and Nginx reverse proxy. Conversations and messages are stored per user and can be retrieved across sessions.",
+      },
+    ],
+  },
+  {
+    slug: "fract-ol",
+    title: "Fract-ol",
+    category: "Graphics programming",
+    date: "2025",
+    status: "Completed",
+    stack: ["C", "MiniLibX", "Complex numbers"],
+    summary:
+      "An interactive fractal renderer with a Julia set that responds to the mouse.",
+    contribution:
+      "Mapped cursor coordinates to the complex parameter, recalculating the Julia set as the pointer moves.",
+    overview:
+      "Fract-ol explores the relationship between complex numbers and pixels. Instead of a fixed Julia-set parameter, I mapped the mouse position to the real and imaginary components so the shape changes interactively.",
+    source: "https://github.com/Nufestus/Fract-ol",
+    visual: "fractol",
+    sections: [
+      {
+        title: "Math as an interaction",
+        body: "The X and Y coordinates of the cursor map to the real and imaginary parts of the complex constant. Each pointer movement changes that constant and recalculates the fractal, making the effect of small parameter changes visible immediately.",
+      },
+    ],
+  },
+  {
+    slug: "inception",
     title: "Inception",
-    category: "INFRASTRUCTURE",
-    date: "June 2026",
+    category: "Infrastructure",
+    date: "2026",
     status: "Completed",
-    description:
-      "Separate services. One coherent system. A complete containerized environment, built and connected from the ground up.",
-    stack: ["Docker", "Docker Compose", "Linux"],
-    outcome:
-      "Independently built and integrated the complete multi-container environment.",
-    problem:
-      "A collection of services only becomes a working stack when the containers can communicate and run together correctly.",
-    ownership:
-      "I independently built the Docker environment and Compose configuration, connected the service containers, and verified that the full stack worked as a unified system.",
-    architecture: ["Docker Compose", "Service containers", "Linux host"],
-    note: "The focus was service integration: configuring communication between containers and understanding how infrastructure choices affect the application as a whole.",
-    kind: "containers",
+    stack: ["Docker", "Docker Compose", "Linux", "Nginx", "MariaDB"],
+    summary:
+      "A complete multi-container environment, configured as one connected system.",
+    contribution:
+      "Independently built the environment and configured communication between its service containers.",
+    overview:
+      "Inception is a system administration project focused on containerized infrastructure. Nginx, a WordPress/PHP-FPM application, and MariaDB run as separate services connected with Docker Compose.",
+    source: "https://github.com/Nufestus/DevOps-Project",
+    visual: "infrastructure",
+    sections: [
+      {
+        title: "Service boundaries",
+        body: "Nginx provides the HTTPS entry point. WordPress runs with PHP-FPM in an application container, while MariaDB provides database persistence. Docker Compose defines how these isolated services communicate.",
+      },
+      {
+        title: "Networking and persistence",
+        body: "Docker networking isolates container traffic and provides service-name resolution between containers. Persistent volumes keep database and application data separate from the containers' writable layers.",
+      },
+    ],
   },
   {
-    number: "04",
-    title: "ft_irc",
-    category: "NETWORK PROGRAMMING",
-    date: "June 2026",
-    status: "Completed",
-    description:
-      "Closer to the wire. An IRC server in C++, built with two teammates to explore sockets and core networking behavior.",
-    stack: ["C++", "Sockets", "Networking"],
-    outcome:
-      "Owned the server-side implementation and collaborated on debugging and stability.",
-    problem:
-      "Building an IRC server means handling connections and networking behavior directly, while keeping the server stable across its core use cases.",
-    ownership:
-      "In a team of three, I owned the server-side implementation and worked with sockets. We collaborated on project structure, debugging, and testing.",
-    architecture: ["IRC clients", "Socket connections", "C++ server"],
-    note: "A hands-on study of network programming, low-level system behavior, and shared debugging. Troubleshooting work contributed to a 40% reduction in received bug reports, as recorded in my resume.",
-    kind: "terminal",
-  },
-  {
-    number: "05",
+    slug: "minishell",
     title: "minishell",
-    category: "SYSTEMS PROGRAMMING",
-    date: "April 2025",
+    category: "Systems programming",
+    date: "2025",
     status: "Completed",
-    description:
-      "Understanding what happens after Enter. A shell in C that reproduces core command-line behavior.",
     stack: ["C", "Unix", "Parsing", "Processes"],
-    outcome:
-      "Implemented command parsing and execution flow for core shell operations.",
-    problem:
-      "A shell needs to turn raw input into commands, then execute those commands and manage the resulting process flow.",
-    ownership:
-      "I handled parsing logic to interpret commands and inputs, and implemented the execution flow to run commands and manage shell operations.",
-    architecture: ["Command input", "Parser", "Execution / processes"],
-    note: "This project deepened my understanding of command parsing, process flow, and systems-level programming in C.",
-    kind: "shell",
+    summary:
+      "A Unix shell implementation exploring command parsing and process execution.",
+    contribution:
+      "Implemented input parsing and the execution flow for core command-line operations.",
+    overview:
+      "minishell reproduces core command-line behavior in C. My contribution focused on interpreting commands and inputs, then implementing the execution flow that runs commands and manages shell operations.",
+    source: "https://github.com/Nufestus/Minishell",
+    visual: "shell",
+    sections: [
+      {
+        title: "Interpreting input",
+        body: "I worked on the parsing logic that turns user input into commands. This required understanding the relationship between the text entered at a prompt and the operations the shell needs to perform.",
+      },
+      {
+        title: "Executing commands",
+        body: "I implemented execution flow and shell operations, developing my understanding of process flow and systems-level programming in C.",
+      },
+    ],
   },
-] as const;
+  {
+    slug: "ft-irc",
+    title: "ft_irc",
+    category: "Network programming",
+    date: "2026",
+    status: "Completed",
+    stack: ["C++", "Sockets", "Networking"],
+    summary:
+      "An IRC server built with two teammates, with direct control over socket behavior.",
+    contribution:
+      "Owned the server-side implementation and collaborated on structure, debugging, and testing.",
+    overview:
+      "ft_irc is a C++ IRC server built in a team of three at 1337. I owned the server-side implementation, working with sockets and core networking behavior.",
+    source: "https://github.com/Nufestus/IRC-Server",
+    visual: "network",
+    sections: [
+      {
+        title: "Working close to the network",
+        body: "The implementation involved sockets and the core behavior of a network server. It was a practical way to understand how client connections relate to server-side operations and low-level system behavior.",
+      },
+      {
+        title: "Building in a team",
+        body: "We collaborated on project structure, debugging, and testing across the server's core use cases. My troubleshooting work contributed to the reduction in received bug reports documented in my resume.",
+      },
+    ],
+  },
+];
