@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { UiIcon } from "./icons";
 import { useState } from "react";
 
 export function ProjectRecording() {
@@ -29,7 +30,7 @@ export function ProjectRecording() {
           onClick={() => setPlaying(!playing)}
         >
           {playing ? "Pause recording" : "Play recording"}{" "}
-          <span aria-hidden="true">{playing ? "Ⅱ" : "▷"}</span>
+          <UiIcon name={playing ? "pause" : "play"} size={16} />
         </button>
       </figcaption>
     </figure>

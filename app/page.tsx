@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ChromeStudy } from "@/components/chrome-study";
-import { ArrowIcon } from "@/components/icons";
+import { ArrowIcon, UiIcon } from "@/components/icons";
 import { SectionHeading } from "@/components/section-heading";
 import { ProjectShowcase } from "@/components/project-showcase";
 import { ExpertiseTabs } from "@/components/expertise-tabs";
@@ -28,7 +28,7 @@ export default function Home() {
           <br />
           to <span>infrastructure.</span>
           <span className="hero-asterisk" aria-hidden="true">
-            ✳
+            <UiIcon name="asterisk" size={72} nonScalingStroke={false} />
           </span>
         </h1>
         <div className="hero-bottom">
@@ -53,7 +53,8 @@ export default function Home() {
               </a>
             </div>
             <p className="hero-location">
-              <span aria-hidden="true">↳</span>1337 Khouribga · Based in Morocco
+              <UiIcon name="location" size={15} />
+              1337 Khouribga · Based in Morocco
             </p>
           </div>
           <div className="hero-visual">

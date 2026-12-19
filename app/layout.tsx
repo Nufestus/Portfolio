@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter, JetBrains_Mono } from "next/font/google";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
+import { JuliaBackground } from "@/components/julia-background";
 import { PageMotion } from "@/components/page-motion";
 import "./globals.css";
 
@@ -49,6 +50,7 @@ export default function RootLayout({
         <a className="skip-link" href="#main">
           Skip to content
         </a>
+        <JuliaBackground />
         <SiteHeader />
         <main id="main">{children}</main>
         <SiteFooter />

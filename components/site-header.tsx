@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { MobileNav } from "./mobile-nav";
-import { ArrowIcon } from "./icons";
+import { ArrowIcon, UiIcon } from "./icons";
 
 export function SiteHeader() {
   return (
@@ -8,7 +8,7 @@ export function SiteHeader() {
       <div className="site-header page-width">
         <Link href="/" className="name-link" aria-label="Ahmed Ammisse, home">
           <span className="identity-symbol" aria-hidden="true">
-            ✳
+            <UiIcon name="code" size={28} />
           </span>
           Ahmed Ammisse<span className="name-period">.</span>
         </Link>

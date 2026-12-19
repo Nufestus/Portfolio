@@ -1,5 +1,7 @@
 "use client";
 
+import { UiIcon } from "./icons";
+import { juliaPalette } from "@/lib/julia-palette";
 import dynamic from "next/dynamic";
 import Image from "next/image";
 import { useState, useSyncExternalStore } from "react";
@@ -32,11 +34,11 @@ export function ChromeStudy() {
       <div
         className="chrome-study"
         role="img"
-        aria-label="An interactive study of reflective silver, with soft blue light and flowing metallic folds"
+        aria-label="Flowing Liquid Chrome reflecting the current colors of the Julia set background"
       >
         <Image
           className="chrome-still"
-          src="/images/chrome-still.webp"
+          src="/images/chrome-julia-still.webp"
           alt=""
           fill
           sizes="(max-width: 760px) 90vw, 50vw"
@@ -44,8 +46,8 @@ export function ChromeStudy() {
         />
         {mode > 0 && (
           <LiquidChrome
-            color="#ceddea"
-            lightMode
+            color="#80bcff"
+            tintSource={juliaPalette}
             speed={paused ? 0 : mode === 1 ? 0.025 : 0.08}
             amplitude={0.36}
             frequencyX={2.3}
@@ -54,7 +56,7 @@ export function ChromeStudy() {
             thickness={1.35}
             depth={0.85}
             roughness={0.16}
-            exposure={1.05}
+            exposure={1.5}
             interactive={!paused && mode === 2}
             rippleStrength={0.35}
             rippleSize={1.4}
@@ -65,7 +67,7 @@ export function ChromeStudy() {
         )}
       </div>
       <figcaption>
-        <span>001 / Interactive material study</span>
+        <span>Liquid Chrome / shared Julia palette</span>
         {mode > 0 && (
           <button
             type="button"
@@ -73,7 +75,7 @@ export function ChromeStudy() {
             aria-pressed={paused}
           >
             {paused ? "Play motion" : "Pause motion"}
-            <span aria-hidden="true">{paused ? "▷" : "Ⅱ"}</span>
+            <UiIcon name={paused ? "play" : "pause"} size={15} />
           </button>
         )}
       </figcaption>

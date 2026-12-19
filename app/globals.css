@@ -1,19 +1,20 @@
 @import "tailwindcss";
 
 :root {
-  --bg-canvas: #fafbfc;
-  --bg-surface: #eaf1f7;
-  --bg-secondary: #dce9f4;
-  --text-primary: #1b2026;
-  --text-muted: #626d78;
-  --border-subtle: #d8dfe5;
-  --accent: #456a8a;
-  --graphite: #191e26;
+  --bg-canvas: #090d14;
+  --bg-surface: #101722;
+  --bg-secondary: #182638;
+  --text-primary: #eef4fc;
+  --text-muted: #a2b0c1;
+  --border-subtle: #293548;
+  --accent: #87caff;
+  --graphite: #101722;
   --metal: #b8c3cf;
   --page-gutter: clamp(22px, 5vw, 88px);
   --section-space: clamp(80px, 10vw, 150px);
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
-  color-scheme: light;
+  --julia-hue: 205;
+  color-scheme: dark;
 }
 @theme inline {
   --color-canvas: var(--bg-canvas);
@@ -67,7 +68,7 @@ summary:focus-visible,
 }
 ::selection {
   color: var(--text-primary);
-  background: #ccdfef;
+  background: #24415d;
 }
 h1,
 h2,
@@ -149,7 +150,7 @@ svg {
   position: sticky;
   top: 0;
   z-index: 30;
-  background: #fafbfcf2;
+  background: #090d14ed;
   border-bottom: 1px solid var(--border-subtle);
 }
 .site-header {
@@ -267,7 +268,7 @@ svg {
   gap: 9px;
   font-size: 11px;
   min-height: 32px;
-  color: #4d5d60;
+  color: #adbfce;
 }
 .availability svg {
   width: 13px;
@@ -279,7 +280,7 @@ svg {
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: #4f8069;
+  background: #83c8be;
   box-shadow: 0 0 0 4px #4f80690d;
 }
 .hero h1 {
@@ -353,11 +354,11 @@ svg {
     transform 0.25s var(--ease-out);
 }
 .button-dark {
-  color: white;
-  background: var(--graphite);
+  color: #071320;
+  background: var(--accent);
 }
 .button-dark:hover {
-  background: var(--accent);
+  background: #b1dcff;
   transform: translateY(-2px);
 }
 .button svg {
@@ -400,12 +401,13 @@ svg {
   overflow: hidden;
   isolation: isolate;
   background: var(--bg-surface);
-  border: 1px solid #e5eaf0;
+  border: 1px solid #26344a;
 }
 .chrome-still {
   object-fit: cover;
   z-index: 0;
   pointer-events: none;
+  filter: hue-rotate(calc((var(--julia-hue) - 205) * 1deg));
 }
 .chrome-study > div {
   position: absolute;
@@ -506,7 +508,8 @@ svg {
   overflow: hidden;
 }
 .pitchmate-preview {
-  background: #dce9f3;
+  background: #142438;
+  color: #eef4fc;
 }
 .relay-preview {
   background: var(--graphite);
@@ -517,7 +520,7 @@ svg {
   justify-content: space-between;
   gap: 20px;
   font-size: 9px;
-  color: #526676;
+  color: #a3b6cc;
 }
 .showcase-relay .preview-topline {
   color: #b5c1ce;
@@ -537,7 +540,7 @@ svg {
   display: block;
   font-size: 11px;
   margin-top: 8px;
-  color: #526676;
+  color: #a3b6cc;
 }
 .showcase-relay .preview-editorial > span {
   color: #b5c1ce;
@@ -590,7 +593,7 @@ svg {
 }
 .project-preview:hover .preview-open {
   background: var(--accent);
-  color: white;
+  color: #071320;
   transform: rotate(45deg);
 }
 .project-information {
@@ -853,7 +856,7 @@ svg {
   padding-block: 85px 95px;
 }
 .about-section .section-heading {
-  border-bottom: 1px solid #cdd9e3;
+  border-bottom: 1px solid #293548;
   padding-bottom: 38px;
   margin-bottom: 60px;
 }
@@ -885,7 +888,7 @@ svg {
   place-items: center;
   width: 63px;
   height: 63px;
-  border: 1px solid #aebdca;
+  border: 1px solid #52667d;
   font-size: 21px;
   font-weight: 600;
   letter-spacing: -0.08em;
@@ -920,7 +923,7 @@ svg {
   gap: 30px 60px;
   margin-block: 27px 20px;
   padding-top: 25px;
-  border-top: 1px solid #cdd9e3;
+  border-top: 1px solid #293548;
 }
 .about-details span {
   font-size: 10px;
@@ -931,7 +934,7 @@ svg {
   margin-top: 7px;
 }
 .about-content .line-link::after {
-  background: #bacbd9;
+  background: #35475d;
 }
 .expertise-heading {
   position: relative;
@@ -962,7 +965,7 @@ svg {
 .expertise-tabs {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  border-bottom: 1px solid #c4d2de;
+  border-bottom: 1px solid #293548;
 }
 .expertise-tabs button {
   position: relative;
@@ -981,15 +984,15 @@ svg {
     background 0.2s;
 }
 .expertise-tabs button + button {
-  border-left: 1px solid #cdd9e3;
+  border-left: 1px solid #293548;
 }
 .expertise-tabs button[aria-selected="true"] {
   border-bottom-color: var(--accent);
   color: var(--text-primary);
-  background: #fafbfc80;
+  background: #182638;
 }
 .expertise-tabs button:hover {
-  background: #fafbfc60;
+  background: #15202d;
 }
 .tab-number {
   font-family: var(--font-jetbrains), monospace;
@@ -1010,7 +1013,7 @@ svg {
   gap: 12%;
   padding: 45px 30px;
   min-height: 355px;
-  border-bottom: 1px solid #c4d2de;
+  border-bottom: 1px solid #293548;
 }
 .expertise-description > svg {
   color: var(--accent);
@@ -1030,11 +1033,11 @@ svg {
   max-width: 52ch;
 }
 .expertise-description .technology-list li {
-  border-color: #becedc;
+  border-color: #35475d;
 }
 .layer-diagram {
   padding-left: 25px;
-  border-left: 1px solid #c4d2de;
+  border-left: 1px solid #293548;
 }
 .layer-diagram > .eyebrow {
   font-size: 9px;
@@ -1048,7 +1051,7 @@ svg {
   display: flex;
   align-items: center;
   gap: 18px;
-  border-top: 1px solid #cdd9e3;
+  border-top: 1px solid #293548;
   padding-block: 18px;
 }
 .layer-diagram li > span {
@@ -1331,12 +1334,13 @@ svg {
   border-top: 1px solid #657183;
   padding-top: 15px;
 }
-.architecture-nodes li + li::before {
-  content: "→";
+.architecture-connector {
   position: absolute;
   left: -27px;
   top: 45px;
   color: #aab7c7;
+  width: 18px;
+  height: 18px;
 }
 .architecture-nodes li > span {
   font-size: 10px;
@@ -2021,7 +2025,7 @@ svg {
     gap: 28px;
     margin-block: 35px;
   }
-  .architecture-nodes li + li::before {
+  .architecture-connector {
     display: none;
   }
   .architecture-nodes strong {
@@ -2078,5 +2082,261 @@ svg {
   .motion-ready [data-reveal] {
     opacity: 1;
     transform: none;
+  }
+}
+
+/* The Julia canvas stays behind every route; content keeps its own contrast. */
+body {
+  isolation: isolate;
+}
+main,
+.site-footer {
+  position: relative;
+  z-index: 1;
+}
+.site-footer {
+  padding-bottom: 90px;
+}
+.julia-background {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+  background: #090d14;
+}
+.julia-background::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    #090d14ef 0%,
+    #090d14a8 45%,
+    #090d1455 80%,
+    #090d1480 100%
+  );
+}
+.julia-still {
+  object-fit: cover;
+  opacity: 0.7;
+}
+.julia-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+}
+.julia-canvas[data-ready="true"] {
+  opacity: 0.72;
+}
+.julia-background:has(.julia-canvas[data-ready="true"]) .julia-still {
+  opacity: 0;
+}
+.hero {
+  position: relative;
+}
+.hero-copy {
+  max-width: 440px;
+}
+.hero-description {
+  color: #b3c1d0;
+}
+.chrome-study {
+  background: #0b121e;
+}
+.chrome-figure figcaption {
+  color: #b1bed0;
+}
+.project-information,
+.systems-heading,
+.system-row,
+.contact-bottom,
+.case-body,
+.case-metadata,
+.case-heading {
+  background: #090d14d9;
+}
+.section-heading {
+  border-top: 1px solid var(--border-subtle);
+  padding-top: 28px;
+}
+.about-section {
+  background: #0e1520f0;
+  border-block: 1px solid var(--border-subtle);
+}
+.expertise-tabs button[aria-selected="true"] {
+  background: #182638;
+}
+.julia-controls {
+  position: fixed;
+  z-index: 35;
+  right: 24px;
+  bottom: 18px;
+  width: 352px;
+  max-width: calc(100vw - 36px);
+  font-family: var(--font-jetbrains), monospace;
+  font-size: 10px;
+}
+.julia-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 48px;
+  background: #101722;
+  border: 1px solid #354359;
+  border-radius: 6px;
+  padding: 0 12px;
+  box-shadow: 0 6px 30px #0004;
+}
+.julia-toolbar button {
+  border: 0;
+  background: none;
+  min-height: 46px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 10px;
+}
+.julia-toggle {
+  color: #a5d5ff;
+}
+.julia-toggle > span:first-child {
+  font-size: 19px;
+}
+.julia-toggle > span:last-child {
+  font-size: 14px;
+}
+.julia-toolbar output {
+  color: #c2cede;
+  font-size: 9px;
+  white-space: nowrap;
+}
+.julia-freeze {
+  color: #b2bfd0;
+}
+.julia-freeze[aria-pressed="true"] {
+  color: #87caff;
+}
+.julia-settings {
+  background: #101722;
+  border: 1px solid #354359;
+  border-radius: 6px;
+  padding: 22px;
+  margin-bottom: 8px;
+  box-shadow: 0 6px 30px #0004;
+}
+.julia-settings-heading h2 {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 18px;
+  letter-spacing: -0.04em;
+}
+.julia-settings-heading p {
+  color: #a2b0c1;
+  line-height: 1.8;
+  font-size: 10px;
+  margin-block: 10px 22px;
+}
+.julia-settings label {
+  display: flex;
+  justify-content: space-between;
+  color: #c2cede;
+}
+.julia-settings label > span {
+  color: #87caff;
+}
+.julia-settings input {
+  accent-color: #87caff;
+  width: 100%;
+  min-height: 32px;
+  margin: 4px 0 15px;
+  cursor: pointer;
+}
+.julia-presets {
+  display: flex;
+  gap: 7px;
+  margin-top: 4px;
+}
+.julia-presets button {
+  border: 1px solid #354359;
+  background: #182638;
+  border-radius: 3px;
+  font-size: 9px;
+  padding: 7px 10px;
+  min-height: 36px;
+}
+.julia-presets button:hover {
+  border-color: #87caff;
+}
+.julia-settings-note {
+  color: #a2b0c1;
+  font-size: 9px;
+  line-height: 1.9;
+  margin-top: 17px;
+}
+@media (max-width: 760px) {
+  .julia-canvas[data-ready="true"],
+  .julia-still {
+    opacity: 0.45;
+  }
+  .julia-background::after {
+    background: #090d1499;
+  }
+  .julia-controls {
+    right: 18px;
+    bottom: 12px;
+    width: 320px;
+  }
+  .julia-toolbar {
+    min-height: 44px;
+    padding-inline: 10px;
+  }
+  .julia-toolbar button {
+    min-height: 44px;
+    font-size: 9px;
+  }
+  .julia-toolbar output {
+    font-size: 8px;
+  }
+  .julia-settings {
+    padding: 18px;
+  }
+  .section-heading {
+    padding-top: 22px;
+  }
+  .site-footer {
+    padding-bottom: 80px;
+  }
+}
+
+/* Lucide React icons share one deliberate weight across all controls. */
+.identity-symbol {
+  display: inline-flex;
+  align-items: center;
+}
+.hero-asterisk .lucide {
+  width: 1em;
+  height: 1em;
+}
+.hero-location .lucide {
+  width: 15px;
+  height: 15px;
+}
+.next-project .lucide {
+  width: clamp(28px, 4vw, 54px);
+  height: clamp(28px, 4vw, 54px);
+}
+.julia-toggle > .lucide:first-child {
+  color: #a5d5ff;
+}
+.julia-freeze .lucide {
+  margin-left: 2px;
+}
+@media (min-width: 1100px) {
+  .hero-footnote > span:last-child {
+    margin-right: 365px;
   }
 }

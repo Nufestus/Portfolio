@@ -6,8 +6,8 @@ export default function Image() {
   return new ImageResponse(
     <div
       style={{
-        background: "#fafbfc",
-        color: "#171a1f",
+        background: "#090d14",
+        color: "#eef4fc",
         width: "100%",
         height: "100%",
         display: "flex",
@@ -30,14 +30,14 @@ export default function Image() {
         }}
       >
         <span>From interface</span>
-        <span style={{ color: "#456a8a" }}>to infrastructure.</span>
+        <span style={{ color: "#87caff" }}>to infrastructure.</span>
       </div>
       <div
         style={{
           display: "flex",
-          borderTop: "1px solid #dce2e8",
+          borderTop: "1px solid #293548",
           paddingTop: 25,
-          color: "#355f91",
+          color: "#87caff",
           fontSize: 20,
         }}
       >

@@ -5,6 +5,10 @@ import { useEffect, useRef, useState, type CSSProperties } from "react";
 
 export interface LiquidChromeProps {
   color?: string | number[];
+  tintSource?: {
+    read: () => number[];
+    subscribe: (listener: () => void) => () => void;
+  };
   speed?: number;
   amplitude?: number;
   frequencyX?: number;
@@ -27,6 +31,7 @@ export interface LiquidChromeProps {
 
 interface Settings {
   tint: number[];
+  tintSource?: LiquidChromeProps["tintSource"];
   speed: number;
   amplitude: number;
   frequency: number[];
@@ -346,6 +351,7 @@ const link = (
 
 const LiquidChrome = ({
   color = "#ffffff",
+  tintSource,
   speed = 0.2,
   amplitude = 0.3,
   frequencyX = 3,
@@ -372,6 +378,7 @@ const LiquidChrome = ({
 
   const settings: Settings = {
     tint: parseColor(color).map((channel) => Math.pow(channel, 2.2)),
+    tintSource,
     speed: Math.max(0, speed),
     amplitude: clamp(amplitude, 0, 2),
     frequency: [Math.max(0.1, frequencyX), Math.max(0.1, frequencyY)],
@@ -394,6 +401,11 @@ const LiquidChrome = ({
     settingsRef.current = settings;
     wakeRef.current?.();
   });
+
+  useEffect(
+    () => tintSource?.subscribe(() => wakeRef.current?.()),
+    [tintSource],
+  );
 
   useEffect(() => {
     const container = containerRef.current;
@@ -563,7 +575,7 @@ const LiquidChrome = ({
       gl.uniform1f(u.uDetail, s.detail);
       gl.uniform1f(u.uSharpness, 5 / (3 * s.thickness));
       gl.uniform1f(u.uPresence, 1 - Math.pow(1 - presence, 3));
-      gl.uniform3fv(u.uTint, s.tint);
+      gl.uniform3fv(u.uTint, s.tintSource?.read() ?? s.tint);
       gl.uniform2f(u.uShift, view.yaw, view.pitch);
       gl.uniform1f(u.uRoughness, s.roughness);
       gl.uniform1f(u.uExposure, s.exposure);

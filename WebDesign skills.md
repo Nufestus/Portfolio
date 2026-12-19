@@ -18,18 +18,18 @@ Use this guide to turn a portfolio brief into a complete, inspected website. The
 
 ## Art direction
 
-For this portfolio, the current direction is light, architectural, contemporary, and editorial. Use white, off-white, ice blue, restrained graphite, and a contained metallic hero visual.
+The current direction is dark, architectural, and contemporary, inspired by the atmosphere and numbered sections of Anouar Boukhmis’s portfolio. Keep the web development identity, real application previews, and the existing Liquid Chrome. A site-wide Julia set reacts to pointer movement and shares its palette with the Chrome. Use blue accents and readable surfaces over the background. This newer user direction supersedes the earlier light theme.
 
 | Token | Default |
 | --- | --- |
-| Canvas | `#FAFBFC` |
-| Blue surface | `#EAF3FC` |
-| Secondary surface | `#D9E9FA` |
-| Primary text | `#171A1F` |
-| Muted text | `#626A75` |
-| Accent / focus | `#355F91` |
-| Subtle border | `#DCE2E8` |
-| Project graphite | `#17191D` |
+| Canvas | `#090D14` |
+| Blue surface | `#101722` |
+| Secondary surface | `#182638` |
+| Primary text | `#EEF4FC` |
+| Muted text | `#A2B0C1` |
+| Accent / focus | `#87CAFF` |
+| Subtle border | `#293548` |
+| Project graphite | `#101722` |
 | Metallic gray | `#B8C3CF` |
 
 Define semantic CSS variables and map them into Tailwind. Adjust values when contrast or composition requires it. Do not revive a superseded theme or add a theme switcher without a reason in the current brief.
@@ -88,6 +88,15 @@ When the brief requests Liquid Chrome, use the official [React Bits component](h
 
 Add further animation only when it improves feedback or comprehension. Prefer transform and opacity, short controlled transitions, and no scroll hijacking or long loading sequence.
 
+## Julia background
+
+- The Julia set is the full-site background, not a replacement for Liquid Chrome.
+- Pointer X and Y change the real and imaginary parts of `c` in `z(n+1) = z(n)^2 + c`.
+- Keep the fractal and Chrome on the same live palette. Read palette values outside React’s pointer render cycle.
+- Render only when parameters or viewport dimensions change; stop work in hidden tabs and release GPU resources.
+- Keep the freeze control, keyboard-accessible parameter sliders, presets, CPU renderer, and real static fallback.
+- Preserve readable content contrast and a usable mobile control panel.
+
 ## Project storytelling
 
 Lead with **PitchMate** in this portfolio. Explain the relationship between its Next.js/React interface, Express REST API, Prisma/PostgreSQL data model, and Docker environment. State Ahmed’s work on teams, memberships, invitations, and friendships across frontend and backend.
@@ -97,6 +106,10 @@ Keep AI Support Desk visible alongside verified systems and graphics projects. P
 For each project, provide a factual description, actual contribution, compact stack information, and a valid case-study or repository link. Give substantial application work room for real imagery. Systems projects can use concise technical diagrams or original demonstrations instead of fake application windows.
 
 Create a dedicated page when the engineering work benefits from more explanation. Include the problem, ownership, relevant architecture and decisions, and actual assets. Keep the page proportional to the available evidence. A diagram should explain real relationships, not serve as a decorative filler image.
+
+## Icons
+
+Use Lucide React through `components/icons.tsx`. The user prefers bold icons: keep a consistent 2.5px stroke and non-scaling strokes for small controls. Use library icons for navigation, playback, settings, location, and copy actions instead of thin custom SVGs or Unicode substitutes.
 
 ## Next.js implementation
 

@@ -1,3 +1,5 @@
+import { ArrowIcon } from "./icons";
+
 type ArchitectureKind = "pitch" | "infrastructure" | "shell" | "network";
 
 const structures = {
@@ -39,8 +41,11 @@ export function Architecture({ kind = "pitch" }: { kind?: ArchitectureKind }) {
         <span>System architecture</span>
       </div>
       <ol className="architecture-nodes">
-        {structures[kind].map(([label, title, note]) => (
+        {structures[kind].map(([label, title, note], index) => (
           <li key={title}>
+            {index > 0 && (
+              <ArrowIcon direction="right" className="architecture-connector" />
+            )}
             <span>{label}</span>
             <strong>{title}</strong>
             <p>{note}</p>

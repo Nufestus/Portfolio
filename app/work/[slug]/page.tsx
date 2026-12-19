@@ -62,7 +62,7 @@ export default async function ProjectPage({ params }: Props) {
                 target="_blank"
                 rel="noreferrer"
               >
-                GitHub <span aria-hidden="true">↗</span>
+                GitHub <ArrowIcon />
               </a>
             </dd>
           </div>
@@ -136,7 +136,7 @@ export default async function ProjectPage({ params }: Props) {
         <span className="muted">Next in the collection</span>
         <Link href={`/work/${nextProject.slug}`}>
           {nextProject.title}
-          <span aria-hidden="true">↗</span>
+          <ArrowIcon />
         </Link>
       </div>
     </div>
