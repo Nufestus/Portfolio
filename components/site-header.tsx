@@ -1,21 +1,35 @@
 import Link from "next/link";
 import { MobileNav } from "./mobile-nav";
+import { ArrowIcon } from "./icons";
 
 export function SiteHeader() {
   return (
-    <header className="site-header page-width">
-      <Link href="/" className="name-link" aria-label="Ahmed Ammisse, home">
-        Ahmed Ammisse<span className="name-period">.</span>
-      </Link>
-      <nav className="desktop-nav" aria-label="Main navigation">
-        <Link href="/#work">Work</Link>
-        <Link href="/#about">About</Link>
-        <Link href="/#contact">Contact</Link>
-        <a href="/ahmed_resume.pdf" download>
-          Résumé <span aria-hidden="true">↗</span>
+    <header className="header-shell">
+      <div className="site-header page-width">
+        <Link href="/" className="name-link" aria-label="Ahmed Ammisse, home">
+          <span className="identity-symbol" aria-hidden="true">
+            ✳
+          </span>
+          Ahmed Ammisse<span className="name-period">.</span>
+        </Link>
+        <nav className="desktop-nav" aria-label="Main navigation">
+          <Link href="/#work">
+            Work<span>01</span>
+          </Link>
+          <Link href="/#about">
+            About<span>02</span>
+          </Link>
+          <Link href="/#contact">
+            Contact<span>03</span>
+          </Link>
+        </nav>
+        <a className="header-resume" href="/ahmed_resume.pdf" download>
+          Résumé
+          <ArrowIcon />
         </a>
-      </nav>
-      <MobileNav />
+        <MobileNav />
+      </div>
+      <div className="reading-progress" aria-hidden="true" />
     </header>
   );
 }

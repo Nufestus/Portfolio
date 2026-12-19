@@ -39,7 +39,7 @@ export function ChromeStudy() {
           src="/images/chrome-still.webp"
           alt=""
           fill
-          sizes="(max-width: 700px) 90vw, 45vw"
+          sizes="(max-width: 760px) 90vw, 50vw"
           priority
         />
         {mode > 0 && (
@@ -65,7 +65,7 @@ export function ChromeStudy() {
         )}
       </div>
       <figcaption>
-        <span>Liquid Chrome / material study</span>
+        <span>001 / Interactive material study</span>
         {mode > 0 && (
           <button
             type="button"

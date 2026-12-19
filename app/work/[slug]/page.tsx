@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { Architecture } from "@/components/architecture";
 import { ProjectRecording } from "@/components/project-recording";
 import { projects } from "@/lib/projects";
+import { ArrowIcon } from "@/components/icons";
 
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
@@ -25,10 +26,12 @@ export default async function ProjectPage({ params }: Props) {
   return (
     <div className="case-page page-width">
       <Link className="line-link back-link" href="/#work">
-        <span aria-hidden="true">←</span> Selected work
+        <ArrowIcon direction="left" /> Selected work
       </Link>
-      <div className="case-heading">
-        <p className="project-type">{project.category}</p>
+      <div className="case-heading" data-reveal>
+        <p className="project-type">
+          0{projects.indexOf(project) + 1} / {project.category}
+        </p>
         <h1>{project.title}</h1>
         <p className="case-introduction">{project.summary}</p>
       </div>
@@ -101,7 +104,7 @@ export default async function ProjectPage({ params }: Props) {
           <figcaption>Implementation overview</figcaption>
         </figure>
       )}
-      <div className="case-body">
+      <div className="case-body" data-reveal>
         <aside>
           <h2>Overview</h2>
           <p className="stack-line">{project.stack.join(" · ")}</p>
@@ -129,8 +132,8 @@ export default async function ProjectPage({ params }: Props) {
           </figcaption>
         </figure>
       )}
-      <div className="next-project">
-        <span className="muted">Next project</span>
+      <div className="next-project" data-reveal>
+        <span className="muted">Next in the collection</span>
         <Link href={`/work/${nextProject.slug}`}>
           {nextProject.title}
           <span aria-hidden="true">↗</span>

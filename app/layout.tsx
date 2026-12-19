@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter, JetBrains_Mono } from "next/font/google";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
+import { PageMotion } from "@/components/page-motion";
 import "./globals.css";
 
 const sans = Inter({
@@ -24,13 +25,13 @@ export const metadata: Metadata = {
         : "http://localhost:3000",
   ),
   title: {
-    default: "Ahmed Ammisse — AI Software Engineer",
+    default: "Ahmed Ammisse — Full-Stack Software Engineer",
     template: "%s — Ahmed Ammisse",
   },
   description:
-    "AI software engineer and 1337 student in Morocco. Full-stack applications, retrieval-augmented generation (RAG), and document loading and chunking.",
+    "Full-stack software engineer and 1337 student in Morocco. Interfaces, APIs, databases, AI document pipelines, and the infrastructure that connects them.",
   openGraph: {
-    title: "Ahmed Ammisse — AI Software Engineer",
+    title: "Ahmed Ammisse — Full-Stack Software Engineer",
     description:
       "AI and RAG document pipelines, full-stack applications, and systems projects. Based in Morocco.",
     type: "website",
@@ -51,6 +52,7 @@ export default function RootLayout({
         <SiteHeader />
         <main id="main">{children}</main>
         <SiteFooter />
+        <PageMotion />
       </body>
     </html>
   );
