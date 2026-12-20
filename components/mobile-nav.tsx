@@ -1,11 +1,30 @@
 "use client";
 
-import { useRef } from "react";
+import { useEffect, useRef } from "react";
 import Link from "next/link";
 import { ArrowIcon, UiIcon } from "./icons";
+import { navigationItems } from "@/lib/navigation";
 
-export function MobileNav() {
+export function MobileNav({
+  active,
+  onNavigate,
+}: {
+  active: string;
+  onNavigate: (section: string) => void;
+}) {
   const ref = useRef<HTMLDetailsElement>(null);
+  useEffect(() => {
+    function dismiss(event: PointerEvent) {
+      if (
+        ref.current?.open &&
+        event.target instanceof Node &&
+        !ref.current.contains(event.target)
+      )
+        ref.current.open = false;
+    }
+    document.addEventListener("pointerdown", dismiss);
+    return () => document.removeEventListener("pointerdown", dismiss);
+  }, []);
   return (
     <details
       className="mobile-nav"
@@ -18,9 +37,9 @@ export function MobileNav() {
       }}
     >
       <summary>
-        Menu{" "}
+        Menu
         <span>
-          <UiIcon name="plus" size={20} />
+          <UiIcon name="plus" size={19} />
         </span>
       </summary>
       <nav
@@ -29,11 +48,26 @@ export function MobileNav() {
           if (ref.current) ref.current.open = false;
         }}
       >
-        <Link href="/#work">Work</Link>
-        <Link href="/#about">About</Link>
-        <Link href="/#contact">Contact</Link>
+        {navigationItems.map((item) => (
+          <Link
+            key={item.id}
+            href={`/#${item.id}`}
+            aria-current={active === item.id ? "location" : undefined}
+            onClick={() => onNavigate(item.id)}
+          >
+            <span className={`nav-icon nav-${item.id}`}>
+              <UiIcon name={item.icon} size={18} />
+            </span>
+            <span>{item.label}</span>
+            <ArrowIcon size={17} />
+          </Link>
+        ))}
         <a href="/ahmed_resume.pdf" download>
-          Résumé <ArrowIcon size={20} />
+          <span className="nav-icon nav-resume">
+            <UiIcon name="resume" size={18} />
+          </span>
+          <span>Résumé</span>
+          <ArrowIcon direction="down" size={17} />
         </a>
       </nav>
     </details>

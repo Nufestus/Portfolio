@@ -13,6 +13,9 @@ import {
   Play,
   Plus,
   Settings2,
+  UserRound,
+  Mail,
+  FileDown,
   type LucideProps,
 } from "lucide-react";
 
@@ -33,6 +36,9 @@ const symbols = {
   play: Play,
   plus: Plus,
   settings: Settings2,
+  user: UserRound,
+  mail: Mail,
+  resume: FileDown,
 };
 
 // Keep small icons visibly bold instead of thinning as their size decreases.

@@ -48,6 +48,10 @@ When requested to use references, inspect their actual rendered pages as well as
 - [Maxime Heckel](https://maximeheckel.com/): technical work demonstrated through real visual output.
 - [Brittany Chiang](https://brittanychiang.com/): clear professional identity and evidence-backed engineering contributions.
 
+## Surface and navigation preference
+
+The user wants translucent plastic surfaces inspired by the supplied rounded navigation reference: separate identity and navigation capsules, soft white highlights, subtle blur, blue icon tiles, and a white/blue/black palette. Apply the material consistently to cards and controls. Use short hover, press, menu, and active-state transitions with reduced-motion support.
+
 ## Copy preference
 
 The user explicitly wants minimal copy. Use direct headings (Projects, About, Skills, Contact), factual descriptions, and action labels. Avoid slogans, section subtitles, repeated introductions, decorative captions, and repeated contributions on homepage cards. Keep detailed ownership and technical explanations on project pages.

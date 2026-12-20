@@ -109,7 +109,7 @@ export default function Home() {
               </a>
             </div>
           </div>
-          <div className="expertise-heading" data-reveal>
+          <div id="skills" className="expertise-heading" data-reveal>
             <h3>Skills</h3>
           </div>
           <ExpertiseTabs />
