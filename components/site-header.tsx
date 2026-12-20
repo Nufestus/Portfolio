@@ -9,6 +9,8 @@ import { navigationItems } from "@/lib/navigation";
 
 export function SiteHeader() {
   const pathname = usePathname();
+  // Native anchors scroll again even when the URL already has this hash.
+  const SectionLink = pathname === "/" ? "a" : Link;
   const [section, setSection] = useState("");
   const active = pathname === "/" ? section : "work";
 
@@ -46,7 +48,7 @@ export function SiteHeader() {
         </Link>
         <nav className="desktop-nav plastic-nav" aria-label="Main navigation">
           {navigationItems.map((item) => (
-            <Link
+            <SectionLink
               key={item.id}
               href={`/#${item.id}`}
               className={`nav-item nav-${item.id}`}
@@ -57,7 +59,7 @@ export function SiteHeader() {
                 <UiIcon name={item.icon} size={17} />
               </span>
               <span className="nav-label">{item.label}</span>
-            </Link>
+            </SectionLink>
           ))}
           <a className="nav-item nav-resume" href="/ahmed_resume.pdf" download>
             <span className="nav-icon">

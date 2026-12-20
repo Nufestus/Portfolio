@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { ArrowIcon, UiIcon } from "./icons";
 import { navigationItems } from "@/lib/navigation";
 
@@ -12,6 +13,9 @@ export function MobileNav({
   active: string;
   onNavigate: (section: string) => void;
 }) {
+  const pathname = usePathname();
+  // Native anchors scroll again even when the URL already has this hash.
+  const SectionLink = pathname === "/" ? "a" : Link;
   const ref = useRef<HTMLDetailsElement>(null);
   useEffect(() => {
     function dismiss(event: PointerEvent) {
@@ -49,7 +53,7 @@ export function MobileNav({
         }}
       >
         {navigationItems.map((item) => (
-          <Link
+          <SectionLink
             key={item.id}
             href={`/#${item.id}`}
             aria-current={active === item.id ? "location" : undefined}
@@ -60,7 +64,7 @@ export function MobileNav({
             </span>
             <span>{item.label}</span>
             <ArrowIcon size={17} />
-          </Link>
+          </SectionLink>
         ))}
         <a href="/ahmed_resume.pdf" download>
           <span className="nav-icon nav-resume">
