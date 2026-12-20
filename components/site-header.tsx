@@ -20,32 +20,38 @@ export function SiteHeader() {
       .map((item) => document.getElementById(item.id))
       .filter((element): element is HTMLElement => element !== null);
     const update = () => {
-      const current = sections
-        .filter(
-          (element) =>
-            element.getBoundingClientRect().top <= innerHeight * 0.45,
-        )
-        .at(-1);
-      setSection(current?.id ?? "");
+      // The last section can be too short to reach the activation line.
+      const atBottom =
+        window.scrollY + window.innerHeight >=
+        document.documentElement.scrollHeight - 1;
+      const current = atBottom
+        ? sections.at(-1)
+        : sections.findLast(
+            (element) =>
+              element.getBoundingClientRect().top <= window.innerHeight * 0.45,
+          );
+      setSection(window.scrollY <= 0 ? "" : (current?.id ?? ""));
     };
     const frame = requestAnimationFrame(update);
-    const observer = new IntersectionObserver(update, {
-      rootMargin: "-15% 0px -45% 0px",
-      threshold: [0, 0.1, 0.5, 1],
-    });
-    sections.forEach((element) => observer.observe(element));
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
     return () => {
       cancelAnimationFrame(frame);
-      observer.disconnect();
+      window.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
     };
   }, [pathname]);
 
   return (
     <header className="header-shell">
       <div className="site-header page-width">
-        <Link href="/" className="name-link" aria-label="Ahmed Ammisse, home">
+        <SectionLink
+          href="/#top"
+          className="name-link"
+          aria-label="Ahmed Ammisse, home"
+        >
           Ahmed Ammisse<span className="name-period">.</span>
-        </Link>
+        </SectionLink>
         <nav className="desktop-nav plastic-nav" aria-label="Main navigation">
           {navigationItems.map((item) => (
             <SectionLink
