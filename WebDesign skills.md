@@ -50,7 +50,7 @@ When requested to use references, inspect their actual rendered pages as well as
 
 ## Remove generic patterns
 
-Prefer an editorial project exhibition and a compact systems index over repetitive card grids.
+The user now prefers a compact two-column project card grid like Anouar’s portfolio. Group all projects together with descriptions, contributions, technology tags, and bold Lucide icons. Show project screenshots and recordings only on the individual case-study pages.
 
 Avoid bento grids, excessive rounded containers, floating technology logos, skill bars, decorative code, fake terminals, fake dashboards, arbitrary gradients, glowing borders, unnecessary glass effects, stock portraits, and invented statistics. Do not fill every empty area with labels or graphics.
 

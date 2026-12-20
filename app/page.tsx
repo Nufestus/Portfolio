@@ -1,17 +1,12 @@
-import Image from "next/image";
-import Link from "next/link";
 import { ChromeStudy } from "@/components/chrome-study";
 import { ArrowIcon, UiIcon } from "@/components/icons";
 import { SectionHeading } from "@/components/section-heading";
-import { ProjectShowcase } from "@/components/project-showcase";
+import { ProjectCard } from "@/components/project-card";
 import { ExpertiseTabs } from "@/components/expertise-tabs";
 import { CopyEmail } from "@/components/contact-actions";
 import { projects } from "@/lib/projects";
 
 export default function Home() {
-  const pitchmate = projects.find((project) => project.slug === "pitchmate")!;
-  const relay = projects.find((project) => project.slug === "ai-support-desk")!;
-  const fractol = projects.find((project) => project.slug === "fract-ol")!;
   return (
     <>
       <section className="hero page-width" aria-labelledby="hero-title">
@@ -79,80 +74,9 @@ export default function Home() {
           <p>Applications, experiments, and the systems underneath.</p>
           <span className="mono">2025 — 2026</span>
         </SectionHeading>
-        <ProjectShowcase project={pitchmate} index="01" />
-        <ProjectShowcase project={relay} index="02" />
-        <article className="fractal-project" data-reveal>
-          <div className="fractal-copy">
-            <p className="eyebrow">03 / Graphics programming</p>
-            <h3>
-              Small equations.
-              <br />
-              <span>Infinite worlds.</span>
-            </h3>
-            <p>{fractol.summary}</p>
-            <ul className="technology-list">
-              <li>C</li>
-              <li>MiniLibX</li>
-              <li>Complex numbers</li>
-            </ul>
-            <Link className="line-link" href="/work/fract-ol">
-              Explore Fract-ol
-              <ArrowIcon />
-            </Link>
-          </div>
-          <Link
-            href="/work/fract-ol"
-            className="fractal-preview"
-            aria-label="Explore Fract-ol and play the original application recording"
-          >
-            <Image
-              src="/images/fractol-still.webp"
-              alt="Julia set rendered in the original C and MiniLibX application"
-              width={600}
-              height={628}
-              sizes="(max-width: 700px) 90vw, 600px"
-            />
-            <span className="fractal-caption">
-              z → z² + c
-              <span>
-                View the experiment
-                <ArrowIcon />
-              </span>
-            </span>
-          </Link>
-        </article>
-        <div className="systems-heading" data-reveal>
-          <div>
-            <p className="eyebrow">Beneath the interface</p>
-            <h3>Closer to the machine.</h3>
-          </div>
-          <p>
-            The foundations: containers,
-            <br />
-            processes, and network connections.
-          </p>
-        </div>
-        <div className="systems-index">
-          {projects.slice(3).map((project, index) => (
-            <Link
-              href={`/work/${project.slug}`}
-              key={project.slug}
-              className="system-row"
-              data-reveal
-            >
-              <span className="system-index">0{index + 4}</span>
-              <div className="system-title">
-                <h4>{project.title}</h4>
-                <p>{project.category}</p>
-              </div>
-              <p className="system-summary">{project.summary}</p>
-              <span className="system-stack">
-                {project.stack.slice(0, 2).join(" / ")}
-              </span>
-              <span className="circle-arrow">
-                <ArrowIcon />
-              </span>
-            </Link>
+        <div className="project-grid">
+          {projects.map((project, index) => (
+            <ProjectCard key={project.slug} project={project} index={index} />
           ))}
         </div>
       </section>
