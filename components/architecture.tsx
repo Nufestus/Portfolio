@@ -1,8 +1,22 @@
 import { ArrowIcon } from "./icons";
 
-type ArchitectureKind = "pitch" | "infrastructure" | "shell" | "network";
+type ArchitectureKind =
+  "pitch" | "infrastructure" | "shell" | "network" | "judge";
+
+const titles = {
+  pitch: "PitchMate",
+  judge: "AI-Judge",
+  infrastructure: "Inception",
+  shell: "minishell",
+  network: "ft_irc",
+};
 
 const structures = {
+  judge: [
+    ["Interface", "Next.js", "Task · Two prompts · Results"],
+    ["Orchestration", "Express.js", "Run API · Stage progress · Safe errors"],
+    ["AI evaluation", "Gemini", "Two candidates · Separate Judge"],
+  ],
   pitch: [
     ["Interface", "Next.js", "Teams · Members · Friendships"],
     ["REST API", "Express.js", "Application services"],
@@ -29,15 +43,7 @@ export function Architecture({ kind = "pitch" }: { kind?: ArchitectureKind }) {
   return (
     <div className={`architecture architecture-${kind}`}>
       <div className="architecture-heading">
-        <span>
-          {kind === "pitch"
-            ? "PitchMate"
-            : kind === "infrastructure"
-              ? "Inception"
-              : kind === "shell"
-                ? "minishell"
-                : "ft_irc"}
-        </span>
+        <span>{titles[kind]}</span>
         <span>System architecture</span>
       </div>
       <ol className="architecture-nodes">
@@ -53,13 +59,15 @@ export function Architecture({ kind = "pitch" }: { kind?: ArchitectureKind }) {
         ))}
       </ol>
       <p className="architecture-footer">
-        {kind === "pitch"
-          ? "Frontend → API → database. End-to-end feature development."
-          : kind === "infrastructure"
-            ? "Docker Compose · isolated services · persistent data"
-            : kind === "shell"
-              ? "C · Unix · command parsing & process execution"
-              : "C++ · sockets · network programming"}
+        {kind === "judge"
+          ? "Independent candidate calls · separate evaluation · run snapshots"
+          : kind === "pitch"
+            ? "Frontend → API → database. End-to-end feature development."
+            : kind === "infrastructure"
+              ? "Docker Compose · isolated services · persistent data"
+              : kind === "shell"
+                ? "C · Unix · command parsing & process execution"
+                : "C++ · sockets · network programming"}
       </p>
     </div>
   );

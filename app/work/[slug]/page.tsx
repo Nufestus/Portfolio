@@ -39,9 +39,10 @@ export default async function ProjectPage({ params }: Props) {
         <div>
           <dt>My role</dt>
           <dd>
-            {project.category === "Full-stack application"
-              ? "Frontend & backend engineering"
-              : project.category}
+            {project.role ??
+              (project.category === "Full-stack application"
+                ? "Frontend & backend engineering"
+                : project.category)}
           </dd>
         </div>
         <div>
