@@ -29,9 +29,7 @@ export default async function ProjectPage({ params }: Props) {
         <ArrowIcon direction="left" /> Selected work
       </Link>
       <div className="case-heading" data-reveal>
-        <p className="project-type">
-          0{projects.indexOf(project) + 1} / {project.category}
-        </p>
+        <p className="project-type">{project.category}</p>
         <h1>{project.title}</h1>
         <p className="case-introduction">{project.summary}</p>
       </div>

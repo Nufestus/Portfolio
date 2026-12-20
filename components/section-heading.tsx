@@ -1,12 +1,10 @@
 import type { ReactNode } from "react";
 
 export function SectionHeading({
-  index,
   title,
   id,
   children,
 }: {
-  index: string;
   title: string;
   id: string;
   children?: ReactNode;
@@ -14,7 +12,6 @@ export function SectionHeading({
   return (
     <div className="section-heading" data-reveal>
       <div className="section-title">
-        <span className="section-index">{index}</span>
         <h2 id={id}>
           {title}
           <span className="accent-period">.</span>

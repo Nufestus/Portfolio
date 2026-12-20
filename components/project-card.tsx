@@ -2,13 +2,7 @@ import Link from "next/link";
 import type { Project } from "@/lib/projects";
 import { ArrowIcon, UiIcon } from "./icons";
 
-export function ProjectCard({
-  project,
-  index,
-}: {
-  project: Project;
-  index: number;
-}) {
+export function ProjectCard({ project }: { project: Project }) {
   const symbol =
     project.visual === "fractol"
       ? "asterisk"
@@ -20,9 +14,6 @@ export function ProjectCard({
       <div className="project-card-top">
         <span className="project-card-symbol">
           <UiIcon name={symbol} size={28} />
-        </span>
-        <span className="project-card-number">
-          {String(index + 1).padStart(2, "0")}
         </span>
         <ArrowIcon />
       </div>

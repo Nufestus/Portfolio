@@ -74,7 +74,6 @@ export function ExpertiseTabs() {
             onClick={() => setSelected(index)}
             onKeyDown={(event) => handleKey(event, index)}
           >
-            <span className="tab-number">0{index + 1}</span>
             {layer.name}
             <ArrowIcon direction="down" />
           </button>

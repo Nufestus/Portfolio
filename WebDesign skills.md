@@ -48,6 +48,10 @@ When requested to use references, inspect their actual rendered pages as well as
 - [Maxime Heckel](https://maximeheckel.com/): technical work demonstrated through real visual output.
 - [Brittany Chiang](https://brittanychiang.com/): clear professional identity and evidence-backed engineering contributions.
 
+## Number labels
+
+Do not add decorative 01/02/03 labels to navigation, skill tabs, section headings, or project cards. Keep dates and mathematical values intact.
+
 ## Surface and navigation preference
 
 The user wants translucent plastic surfaces inspired by the supplied rounded navigation reference: separate identity and navigation capsules, soft white highlights, subtle blur, blue icon tiles, and a white/blue/black palette. Apply the material consistently to cards and controls. Use short hover, press, menu, and active-state transitions with reduced-motion support.

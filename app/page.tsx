@@ -55,10 +55,10 @@ export default function Home() {
         className="work-section page-width"
         aria-labelledby="work-title"
       >
-        <SectionHeading index="01" title="Projects" id="work-title" />
+        <SectionHeading title="Projects" id="work-title" />
         <div className="project-grid">
-          {projects.map((project, index) => (
-            <ProjectCard key={project.slug} project={project} index={index} />
+          {projects.map((project) => (
+            <ProjectCard key={project.slug} project={project} />
           ))}
         </div>
       </section>
@@ -69,7 +69,7 @@ export default function Home() {
         aria-labelledby="about-title"
       >
         <div className="page-width">
-          <SectionHeading index="02" title="About" id="about-title" />
+          <SectionHeading title="About" id="about-title" />
           <div className="about-grid" data-reveal>
             <div className="about-title">
               <div className="education">
@@ -121,7 +121,7 @@ export default function Home() {
         className="contact-section page-width"
         aria-labelledby="contact-title"
       >
-        <SectionHeading index="03" title="Contact" id="contact-title" />
+        <SectionHeading title="Contact" id="contact-title" />
         <div className="contact-bottom" data-reveal>
           <div className="contact-email">
             <a href="mailto:ahmmadammisse@gmail.com">ahmmadammisse@gmail.com</a>

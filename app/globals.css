@@ -2967,3 +2967,50 @@ html {
 .desktop-nav .nav-label {
   font-size: 14px;
 }
+
+/* Navigation and actions use the same clear, fully rounded plastic shell. */
+.button,
+.text-link,
+.line-link,
+.contact-links a,
+.copy-email,
+.chrome-figure button,
+.recording button,
+.julia-presets button {
+  border-radius: 999px;
+  background: var(--plastic-shell);
+  border: 1px solid var(--plastic-border);
+  box-shadow: var(--plastic-shadow);
+  backdrop-filter: blur(24px) saturate(140%);
+  -webkit-backdrop-filter: blur(24px) saturate(140%);
+  color: #e2efff;
+}
+.button {
+  border-color: #b3dbff55;
+  color: #c2e4ff;
+}
+.button:hover,
+.text-link:hover,
+.line-link:hover,
+.contact-links a:hover,
+.copy-email:hover,
+.chrome-figure button:hover,
+.recording button:hover,
+.julia-presets button:hover {
+  background:
+    linear-gradient(165deg, #bddfff20, #ffffff08 55%, #ffffff10), #10151dd6;
+  border-color: #b9dcff70;
+  box-shadow:
+    inset 0 1px 0 #ffffff24,
+    inset 0 -1px 0 #0005,
+    0 10px 28px #0004;
+}
+.expertise-tabs button,
+.expertise-tabs button + button,
+.mobile-nav nav a,
+.julia-toolbar button {
+  border-radius: 999px;
+}
+.project-card-top > svg {
+  margin-left: auto;
+}
