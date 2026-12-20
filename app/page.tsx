@@ -2,7 +2,7 @@ import { ChromeStudy } from "@/components/chrome-study";
 import { ArrowIcon, UiIcon } from "@/components/icons";
 import { SectionHeading } from "@/components/section-heading";
 import { ProjectCard } from "@/components/project-card";
-import { ExpertiseTabs } from "@/components/expertise-tabs";
+import { Skills } from "@/components/skills";
 import { CopyEmail } from "@/components/contact-actions";
 import { projects } from "@/lib/projects";
 
@@ -112,7 +112,7 @@ export default function Home() {
           <div id="skills" className="expertise-heading" data-reveal>
             <h3>Skills</h3>
           </div>
-          <ExpertiseTabs />
+          <Skills />
         </div>
       </section>
 

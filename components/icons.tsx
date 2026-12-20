@@ -16,6 +16,12 @@ import {
   UserRound,
   Mail,
   FileDown,
+  PanelsTopLeft,
+  Server,
+  Database,
+  BrainCircuit,
+  Container,
+  Terminal,
   type LucideProps,
 } from "lucide-react";
 
@@ -39,6 +45,12 @@ const symbols = {
   user: UserRound,
   mail: Mail,
   resume: FileDown,
+  frontend: PanelsTopLeft,
+  server: Server,
+  database: Database,
+  ai: BrainCircuit,
+  containers: Container,
+  terminal: Terminal,
 };
 
 // Keep small icons visibly bold instead of thinning as their size decreases.

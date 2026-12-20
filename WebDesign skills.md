@@ -56,6 +56,10 @@ Do not add decorative 01/02/03 labels to navigation, skill tabs, section heading
 
 The user wants translucent plastic surfaces inspired by the supplied rounded navigation reference: separate identity and navigation capsules, soft white highlights, subtle blur, blue icon tiles, and a white/blue/black palette. Apply the material consistently to cards and controls. Use short hover, press, menu, and active-state transitions with reduced-motion support.
 
+## Skills section
+
+Show concrete technologies verified against the résumé and project repositories, grouped in visible rows: Languages, Frontend, Backend, Databases, AI, Infrastructure, and Systems & tools. Avoid abstract workflow diagrams, hidden skill tabs, generic descriptions, and invented proficiency ratings. Keep the plastic surface and bold Lucide category icons.
+
 ## Copy preference
 
 The user explicitly wants minimal copy. Use direct headings (Projects, About, Skills, Contact), factual descriptions, and action labels. Avoid slogans, section subtitles, repeated introductions, decorative captions, and repeated contributions on homepage cards. Keep detailed ownership and technical explanations on project pages.
