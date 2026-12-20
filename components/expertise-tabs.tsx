@@ -5,40 +5,35 @@ import { ArrowIcon, LayerIcon } from "./icons";
 
 const layers = [
   {
-    name: "Interface",
-    heading: "Where people meet the product.",
+    name: "Frontend",
+    heading: "React & Next.js",
     description:
-      "I connect React and Next.js interfaces to real application workflows, from team management to customer support conversations.",
+      "Interfaces for team management, order tracking, and support conversations.",
     tools: ["React", "Next.js", "TypeScript", "HTML & CSS"],
     nodes: ["User interaction", "React interface", "API client"],
-    note: "Components → pages → complete workflows",
   },
   {
-    name: "Application",
-    heading: "The logic behind every interaction.",
+    name: "Backend",
+    heading: "Express APIs",
     description:
-      "I build Express services and REST APIs that turn interface actions into reliable workflows, with authentication and access scoped to the signed-in user.",
+      "REST APIs with validation, authentication, and user-scoped access.",
     tools: ["Node.js", "Express", "REST APIs", "Session authentication"],
     nodes: ["HTTP request", "Application service", "Data access"],
-    note: "Routes → services → data access",
   },
   {
     name: "Data & AI",
-    heading: "Information with a useful purpose.",
+    heading: "PostgreSQL & RAG",
     description:
-      "I model connected application data with Prisma and PostgreSQL, and build RAG pipelines that retrieve relevant documentation for AI support answers.",
+      "Relational data models and document retrieval for AI support answers.",
     tools: ["PostgreSQL", "Prisma", "RAG", "Document chunking"],
     nodes: ["Documentation", "Retrieval", "Grounded answer"],
-    note: "Load → chunk → retrieve → answer",
   },
   {
     name: "Systems",
-    heading: "A foundation beneath the framework.",
-    description:
-      "C, C++, and Unix projects taught me to work with processes, sockets, and service boundaries. Docker Compose brings that systems perspective to my web applications.",
+    heading: "C, C++ & Docker",
+    description: "Shells, socket servers, and containerized applications.",
     tools: ["C & C++", "Unix", "Docker", "Linux"],
     nodes: ["Entry point", "Isolated services", "Persistent data"],
-    note: "Networking · processes · deployment",
   },
 ];
 
@@ -106,7 +101,6 @@ export function ExpertiseTabs() {
             </ul>
           </div>
           <div className="layer-diagram">
-            <p className="eyebrow">A connected way of thinking</p>
             <ol>
               {layer.nodes.map((node, i) => (
                 <li key={node}>
@@ -116,7 +110,6 @@ export function ExpertiseTabs() {
                 </li>
               ))}
             </ol>
-            <p className="diagram-note">{layer.note}</p>
           </div>
         </div>
       ))}

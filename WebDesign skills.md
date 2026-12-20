@@ -48,6 +48,10 @@ When requested to use references, inspect their actual rendered pages as well as
 - [Maxime Heckel](https://maximeheckel.com/): technical work demonstrated through real visual output.
 - [Brittany Chiang](https://brittanychiang.com/): clear professional identity and evidence-backed engineering contributions.
 
+## Copy preference
+
+The user explicitly wants minimal copy. Use direct headings (Projects, About, Skills, Contact), factual descriptions, and action labels. Avoid slogans, section subtitles, repeated introductions, decorative captions, and repeated contributions on homepage cards. Keep detailed ownership and technical explanations on project pages.
+
 ## Remove generic patterns
 
 The user now prefers a compact two-column project card grid like Anouar’s portfolio. Group all projects together with descriptions, contributions, technology tags, and bold Lucide icons. Show project screenshots and recordings only on the individual case-study pages.

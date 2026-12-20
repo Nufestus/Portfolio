@@ -26,13 +26,8 @@ export function ProjectCard({
         </span>
         <ArrowIcon />
       </div>
-      <p className="project-card-category">{project.category}</p>
       <h3>{project.title}</h3>
       <p className="project-card-summary">{project.summary}</p>
-      <div className="project-card-contribution">
-        <span>My contribution</span>
-        <p>{project.contribution}</p>
-      </div>
       <ul
         className="technology-list"
         aria-label={`${project.title} technologies`}

@@ -67,7 +67,6 @@ export function ChromeStudy() {
         )}
       </div>
       <figcaption>
-        <span>Liquid Chrome / shared Julia palette</span>
         {mode > 0 && (
           <button
             type="button"

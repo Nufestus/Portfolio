@@ -102,7 +102,6 @@ export default async function ProjectPage({ params }: Props) {
       ) : (
         <figure className="case-visual">
           <Architecture kind={project.visual} />
-          <figcaption>Implementation overview</figcaption>
         </figure>
       )}
       <div className="case-body" data-reveal>
@@ -134,7 +133,7 @@ export default async function ProjectPage({ params }: Props) {
         </figure>
       )}
       <div className="next-project" data-reveal>
-        <span className="muted">Next in the collection</span>
+        <span className="muted">Next project</span>
         <Link href={`/work/${nextProject.slug}`}>
           {nextProject.title}
           <ArrowIcon />

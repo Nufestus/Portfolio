@@ -258,11 +258,8 @@ export function JuliaBackground() {
         {expanded && (
           <div id="julia-settings" className="julia-settings">
             <div className="julia-settings-heading">
-              <h2>A little Fract-ol, everywhere.</h2>
-              <p>
-                Move your mouse to change c in z² + c. The Chrome shares the
-                same palette.
-              </p>
+              <h2>Julia set</h2>
+              <p>Move the mouse to change c.</p>
             </div>
             <label htmlFor="julia-real">
               Real part <span>Re(c)</span>
@@ -311,11 +308,6 @@ export function JuliaBackground() {
                 </button>
               ))}
             </div>
-            <p className="julia-settings-note">
-              Horizontal → real · Vertical → imaginary
-              <br />
-              No automatic animation. You’re in control.
-            </p>
           </div>
         )}
         <div className="julia-toolbar">

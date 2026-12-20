@@ -2440,3 +2440,30 @@ main,
     font-size: 13px;
   }
 }
+
+/* Keep the copy short and let the projects carry the page. */
+.hero {
+  padding-bottom: 45px;
+}
+.hero-description {
+  margin-top: 0;
+}
+.chrome-figure figcaption {
+  justify-content: flex-end;
+}
+.about-grid {
+  align-items: start;
+}
+.about-title .education {
+  margin-top: 0;
+}
+.project-card .technology-list {
+  margin-top: 24px;
+}
+.contact-section .section-heading h2 {
+  font-size: clamp(34px, 4.2vw, 62px);
+  margin: 0;
+}
+.contact-section .section-heading {
+  margin-bottom: 32px;
+}

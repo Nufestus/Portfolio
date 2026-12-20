@@ -19,31 +19,23 @@ export default function Home() {
           </a>
         </div>
         <h1 id="hero-title">
-          From interface
+          Ahmed
           <br />
-          to <span>infrastructure.</span>
-          <span className="hero-asterisk" aria-hidden="true">
-            <UiIcon name="asterisk" size={72} nonScalingStroke={false} />
-          </span>
+          <span>Ammisse.</span>
         </h1>
         <div className="hero-bottom">
           <div className="hero-copy">
-            <p className="hero-intro">
-              Hi, I’m Ahmed.
-              <span className="intro-rule" />
-            </p>
             <p className="hero-description">
-              I build full-stack applications, from user interfaces and APIs to
-              databases and deployment. With a growing focus on AI that connects
-              people to useful information.
+              Web applications, APIs, and AI tools built with TypeScript, React,
+              and Node.js.
             </p>
             <div className="hero-actions">
               <a className="button button-dark" href="#work">
-                Explore my work
+                Projects
                 <ArrowIcon direction="down" />
               </a>
               <a className="text-link" href="mailto:ahmmadammisse@gmail.com">
-                Let’s talk
+                Email
                 <ArrowIcon />
               </a>
             </div>
@@ -56,13 +48,6 @@ export default function Home() {
             <ChromeStudy />
           </div>
         </div>
-        <div className="hero-footnote">
-          <span>Interfaces with purpose. Systems with depth.</span>
-          <span>
-            Scroll to explore
-            <ArrowIcon direction="down" />
-          </span>
-        </div>
       </section>
 
       <section
@@ -70,10 +55,7 @@ export default function Home() {
         className="work-section page-width"
         aria-labelledby="work-title"
       >
-        <SectionHeading index="01" title="Selected work" id="work-title">
-          <p>Applications, experiments, and the systems underneath.</p>
-          <span className="mono">2025 — 2026</span>
-        </SectionHeading>
+        <SectionHeading index="01" title="Projects" id="work-title" />
         <div className="project-grid">
           {projects.map((project, index) => (
             <ProjectCard key={project.slug} project={project} index={index} />
@@ -87,23 +69,9 @@ export default function Home() {
         aria-labelledby="about-title"
       >
         <div className="page-width">
-          <SectionHeading
-            index="02"
-            title="A little more human"
-            id="about-title"
-          >
-            <p>The person behind the pull requests.</p>
-          </SectionHeading>
+          <SectionHeading index="02" title="About" id="about-title" />
           <div className="about-grid" data-reveal>
             <div className="about-title">
-              <p className="eyebrow">Engineer. Student. Always curious.</p>
-              <h3>
-                Understanding
-                <br />
-                the whole
-                <br />
-                <span>picture.</span>
-              </h3>
               <div className="education">
                 <span className="education-mark" aria-hidden="true">
                   1337
@@ -119,25 +87,12 @@ export default function Home() {
               </div>
             </div>
             <div className="about-content">
-              <p className="about-lead">
-                Good software starts with understanding how the pieces connect.
-              </p>
               <p>
-                I’m Ahmed Ammisse, a software engineer and computer science
-                student at 1337 in Morocco. I work across frontend interfaces,
-                backend services, and databases, and I’m deepening my AI
-                engineering skills through retrieval-augmented generation.
+                I study computer science at 1337 Khouribga. My projects cover
+                web development, AI applications, and systems programming in C
+                and C++.
               </p>
-              <p>
-                My path started close to the machine: parsing commands in C,
-                handling sockets in C++, and connecting isolated services. That
-                foundation shapes the way I build web applications today.
-              </p>
-              <p>
-                I’m looking for an internship or junior engineering role where I
-                can contribute across the stack, ask useful questions, and keep
-                learning.
-              </p>
+              <p>I’m looking for an internship or junior engineering role.</p>
               <div className="about-details">
                 <div>
                   <span>Based in</span>
@@ -149,19 +104,13 @@ export default function Home() {
                 </div>
               </div>
               <a className="line-link" href="/ahmed_resume.pdf" download>
-                My background, on one page
+                Download résumé
                 <ArrowIcon direction="down" />
               </a>
             </div>
           </div>
           <div className="expertise-heading" data-reveal>
-            <p className="eyebrow">How I work across the stack</p>
-            <h3>
-              Different layers.
-              <br />
-              <span>One connected system.</span>
-            </h3>
-            <p>Select a layer to look a little deeper.</p>
+            <h3>Skills</h3>
           </div>
           <ExpertiseTabs />
         </div>
@@ -172,25 +121,7 @@ export default function Home() {
         className="contact-section page-width"
         aria-labelledby="contact-title"
       >
-        <div className="contact-topline" data-reveal>
-          <p className="eyebrow">
-            <span className="section-index">03</span>Have something in mind?
-          </p>
-          <span className="availability">
-            <span className="status-dot" />
-            Let’s build something together
-          </span>
-        </div>
-        <h2 id="contact-title" data-reveal>
-          Good things start
-          <br />
-          with{" "}
-          <a href="mailto:ahmmadammisse@gmail.com">
-            a conversation
-            <ArrowIcon />
-          </a>
-          .
-        </h2>
+        <SectionHeading index="03" title="Contact" id="contact-title" />
         <div className="contact-bottom" data-reveal>
           <div className="contact-email">
             <a href="mailto:ahmmadammisse@gmail.com">ahmmadammisse@gmail.com</a>

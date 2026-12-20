@@ -29,8 +29,8 @@ export default function Image() {
           letterSpacing: -5,
         }}
       >
-        <span>From interface</span>
-        <span style={{ color: "#87caff" }}>to infrastructure.</span>
+        <span>Ahmed Ammisse</span>
+        <span style={{ color: "#87caff" }}>Full-stack developer.</span>
       </div>
       <div
         style={{
