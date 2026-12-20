@@ -98,24 +98,28 @@ export const projects: Project[] = [
     ],
   },
   {
-    slug: "fract-ol",
-    title: "Fract-ol",
-    category: "Graphics programming",
-    date: "2025",
+    slug: "ft-irc",
+    title: "ft_irc",
+    category: "Network programming",
+    date: "2026",
     status: "Completed",
-    stack: ["C", "MiniLibX", "Complex numbers"],
+    stack: ["C++", "Sockets", "Networking"],
     summary:
-      "An interactive fractal renderer with a Julia set that responds to the mouse.",
+      "An IRC server built with two teammates, with direct control over socket behavior.",
     contribution:
-      "Mapped cursor coordinates to the complex parameter, recalculating the Julia set as the pointer moves.",
+      "Owned the server-side implementation and collaborated on structure, debugging, and testing.",
     overview:
-      "Fract-ol explores the relationship between complex numbers and pixels. Instead of a fixed Julia-set parameter, I mapped the mouse position to the real and imaginary components so the shape changes interactively.",
-    source: "https://github.com/Nufestus/Fract-ol",
-    visual: "fractol",
+      "ft_irc is a C++ IRC server built in a team of three at 1337. I owned the server-side implementation, working with sockets and core networking behavior.",
+    source: "https://github.com/Nufestus/IRC-Server",
+    visual: "network",
     sections: [
       {
-        title: "Math as an interaction",
-        body: "The X and Y coordinates of the cursor map to the real and imaginary parts of the complex constant. Each pointer movement changes that constant and recalculates the fractal, making the effect of small parameter changes visible immediately.",
+        title: "Working close to the network",
+        body: "The implementation involved sockets and the core behavior of a network server. It was a practical way to understand how client connections relate to server-side operations and low-level system behavior.",
+      },
+      {
+        title: "Building in a team",
+        body: "We collaborated on project structure, debugging, and testing across the server's core use cases. My troubleshooting work contributed to the reduction in received bug reports documented in my resume.",
       },
     ],
   },
@@ -172,28 +176,24 @@ export const projects: Project[] = [
     ],
   },
   {
-    slug: "ft-irc",
-    title: "ft_irc",
-    category: "Network programming",
-    date: "2026",
+    slug: "fract-ol",
+    title: "Fract-ol",
+    category: "Graphics programming",
+    date: "2025",
     status: "Completed",
-    stack: ["C++", "Sockets", "Networking"],
+    stack: ["C", "MiniLibX", "Complex numbers"],
     summary:
-      "An IRC server built with two teammates, with direct control over socket behavior.",
+      "An interactive fractal renderer with a Julia set that responds to the mouse.",
     contribution:
-      "Owned the server-side implementation and collaborated on structure, debugging, and testing.",
+      "Mapped cursor coordinates to the complex parameter, recalculating the Julia set as the pointer moves.",
     overview:
-      "ft_irc is a C++ IRC server built in a team of three at 1337. I owned the server-side implementation, working with sockets and core networking behavior.",
-    source: "https://github.com/Nufestus/IRC-Server",
-    visual: "network",
+      "Fract-ol explores the relationship between complex numbers and pixels. Instead of a fixed Julia-set parameter, I mapped the mouse position to the real and imaginary components so the shape changes interactively.",
+    source: "https://github.com/Nufestus/Fract-ol",
+    visual: "fractol",
     sections: [
       {
-        title: "Working close to the network",
-        body: "The implementation involved sockets and the core behavior of a network server. It was a practical way to understand how client connections relate to server-side operations and low-level system behavior.",
-      },
-      {
-        title: "Building in a team",
-        body: "We collaborated on project structure, debugging, and testing across the server's core use cases. My troubleshooting work contributed to the reduction in received bug reports documented in my resume.",
+        title: "Math as an interaction",
+        body: "The X and Y coordinates of the cursor map to the real and imaginary parts of the complex constant. Each pointer movement changes that constant and recalculates the fractal, making the effect of small parameter changes visible immediately.",
       },
     ],
   },

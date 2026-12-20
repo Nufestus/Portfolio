@@ -99,6 +99,8 @@ Add further animation only when it improves feedback or comprehension. Prefer tr
 
 ## Project storytelling
 
+Project order: **PitchMate**, **AI Support Desk**, **ft_irc**, **Inception**, **minishell**, then **Fract-ol**. Keep Fract-ol after ft_irc.
+
 Lead with **PitchMate** in this portfolio. Explain the relationship between its Next.js/React interface, Express REST API, Prisma/PostgreSQL data model, and Docker environment. State Ahmed’s work on teams, memberships, invitations, and friendships across frontend and backend.
 
 Keep AI Support Desk visible alongside verified systems and graphics projects. Preserve its approved completed status while describing implemented authentication, order access, conversation persistence, and infrastructure accurately.
