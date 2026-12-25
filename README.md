@@ -11,6 +11,18 @@ November 2024 — Present · Khouribga, Morocco
 
 ## Projects
 
+### PitchMate
+
+**2026 — Present · React, Next.js, Node.js, Express, Prisma, PostgreSQL, REST APIs**
+
+A full-stack platform that connects amateur football teams to organize games.
+
+- Own end-to-end development of team creation, team management, memberships, and friendships across the frontend and backend.
+- Design Prisma data models and PostgreSQL relationships for teams, members, invitations, and friendships.
+- Connect database logic to backend services and frontend workflows.
+
+[View the project repository](https://github.com/anouar-boukhmis/ft_transcendence)
+
 ### AI Support Desk (Relay)
 
 **Completed December 2026 · Next.js, React, TypeScript, Express, PostgreSQL, Prisma, Docker, Nginx, RAG**
@@ -24,31 +36,20 @@ A full-stack customer support application that combines order management and sup
 
 [View the project on GitHub](https://github.com/Nufestus/AI-Support-Desk)
 
-### PitchMate
+### AI-Judge (PrompTrial)
 
-**2026 — Present · React, Next.js, Node.js, Express, Prisma, PostgreSQL, REST APIs**
+**2026 · TypeScript, Express, Gemini API, Next.js, Zod, Docker**
 
-A full-stack platform that connects amateur football teams to organize games.
+An AI evaluation application that compares two system prompts on the same task with independent Gemini calls and a separate Judge.
 
-- Own end-to-end development of team creation, team management, memberships, and friendships across the frontend and backend.
-- Design Prisma data models and PostgreSQL relationships for teams, members, invitations, and friendships.
-- Connect database logic to backend services and frontend workflows.
+- Built the Express API, candidate calls, run orchestration, stage progress, and provider error handling.
+- Return a run ID immediately and expose snapshots for the frontend to poll as candidates and judging finish.
+- Preserve successful outputs when another stage fails, with completed, partial, and failed run states.
+- Worked with Anouar, who implemented the frontend design and Judge, including randomized presentation order and score validation.
 
-[View the project repository](https://github.com/anouar-boukhmis/ft_transcendence)
+Run state is held in memory and resets when the server restarts.
 
-### Fract-ol
-
-**2025 · C, MiniLibX, Complex Numbers**
-
-Built an interactive fractal renderer, mapping mouse coordinates to the complex parameter of a Julia set so the image changes as the cursor moves.
-
-[View the project on GitHub](https://github.com/Nufestus/Fract-ol)
-
-### Inception
-
-**June 2026 · Docker, Docker Compose, Linux**
-
-Independently built a complete multi-container environment, configuring communication between service containers and ensuring the stack operated as a unified system.
+[View the project on GitHub](https://github.com/Nufestus/Ai-Judge)
 
 ### ft_irc
 
@@ -62,11 +63,19 @@ Built an IRC server with two teammates, owning the server-side implementation an
 
 Developed a shell that reproduces core command-line behavior. Handled command parsing and implemented execution flow to run commands and manage shell operations.
 
+### Fract-ol
+
+**2025 · C, MiniLibX, Complex Numbers**
+
+Built an interactive fractal renderer, mapping mouse coordinates to the complex parameter of a Julia set so the image changes as the cursor moves.
+
+[View the project on GitHub](https://github.com/Nufestus/Fract-ol)
+
 ## Technical Skills
 
 | Area                 | Technologies                                    |
 | -------------------- | ----------------------------------------------- |
-| AI & RAG             | Retrieval-augmented generation, document loading, tokenization, chunking |
+| AI & RAG             | Gemini API, LLM orchestration, retrieval-augmented generation, document loading, tokenization, chunking |
 | Languages            | JavaScript, TypeScript, C++, C, Bash, HTML/CSS  |
 | Frameworks & runtime | React, Next.js, Express, Node.js                |
 | Database & ORM       | PostgreSQL, Prisma                              |

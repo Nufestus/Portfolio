@@ -4,11 +4,13 @@ import { ArrowIcon, UiIcon } from "./icons";
 
 export function ProjectCard({ project }: { project: Project }) {
   const symbol =
-    project.visual === "fractol"
-      ? "asterisk"
-      : project.visual === "infrastructure"
-        ? "layers"
-        : "code";
+    project.visual === "judge"
+      ? "ai"
+      : project.visual === "fractol"
+        ? "asterisk"
+        : project.visual === "infrastructure"
+          ? "layers"
+          : "code";
   return (
     <Link href={`/work/${project.slug}`} className="project-card" data-reveal>
       <div className="project-card-top">

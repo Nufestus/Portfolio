@@ -5,6 +5,7 @@ export type Project = {
   date: string;
   status: string;
   role?: string;
+  featured?: boolean;
   stack: string[];
   summary: string;
   contribution: string;
@@ -107,15 +108,23 @@ export const projects: Project[] = [
   {
     slug: "ai-judge",
     title: "AI-Judge",
-    category: "AI application",
+    category: "AI evaluation",
     date: "2026",
     status: "Integrated prototype",
     role: "Backend & AI orchestration",
-    stack: ["TypeScript", "Express.js", "Gemini", "Next.js", "Zod", "Docker"],
+    stack: [
+      "TypeScript",
+      "Express.js",
+      "Gemini API",
+      "LLM evaluation",
+      "Next.js",
+      "Zod",
+      "Docker",
+    ],
     summary:
-      "A prompt-comparison application that runs two AI candidates on the same task and evaluates their outputs with a separate Judge.",
+      "Compare two prompts with parallel Gemini calls and an independent AI judge.",
     contribution:
-      "Built the Express API, candidate calls, run state, orchestration, and safe provider error handling.",
+      "Built the Express API and orchestrator, with isolated candidate calls, stage progress, and safe provider error handling.",
     overview:
       "AI-Judge, branded PrompTrial, compares two system prompts against a shared task. Two independent Gemini calls produce candidate responses, then a separate Judge evaluates the outputs. The interface presents progress, raw responses, scores, and a winner or tie.",
     source: "https://github.com/Nufestus/Ai-Judge",
@@ -126,11 +135,11 @@ export const projects: Project[] = [
         body: "I built the Express run API and orchestrator. Creating a run returns an ID immediately; the frontend polls snapshots as the two candidates and Judge progress. Run state records individual stage results and distinguishes completed, partial, and failed runs.",
       },
       {
-        title: "Handling provider failures",
-        body: "Candidate requests use the same model settings and preserve the returned outputs. Provider failures are translated into safe categories such as timeout, quota, authentication, and model unavailability, without returning credentials or raw provider errors to the browser.",
+        title: "Run state and provider failures",
+        body: "Each candidate uses the same model settings and progresses independently. A failed candidate or Judge produces a partial or failed run while preserving available outputs. The API translates provider errors into safe categories without exposing credentials. Run state lives in an in-memory Map and resets when the server restarts.",
       },
       {
-        title: "Working across team boundaries",
+        title: "Team contributions",
         body: "Anouar implemented the frontend design and Judge, including score validation, randomized presentation order, reverse mapping, and winner rechecks. Adapters integrate those components with my API while preserving his scoring logic and interface design.",
       },
     ],
@@ -164,6 +173,7 @@ export const projects: Project[] = [
   {
     slug: "inception",
     title: "Inception",
+    featured: false,
     category: "Infrastructure",
     date: "2026",
     status: "Completed",
@@ -236,3 +246,7 @@ export const projects: Project[] = [
     ],
   },
 ];
+
+export const featuredProjects = projects.filter(
+  (project) => project.featured !== false,
+);

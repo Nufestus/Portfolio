@@ -511,7 +511,8 @@ svg {
   background: #142438;
   color: #eef4fc;
 }
-.relay-preview {
+.relay-preview,
+.judge-preview {
   background: var(--graphite);
   color: #f3f6f9;
 }

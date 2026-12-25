@@ -4,7 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Architecture } from "@/components/architecture";
 import { ProjectRecording } from "@/components/project-recording";
-import { projects } from "@/lib/projects";
+import { featuredProjects, projects } from "@/lib/projects";
 import { ArrowIcon } from "@/components/icons";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -22,7 +22,9 @@ export default async function ProjectPage({ params }: Props) {
   const project = projects.find((project) => project.slug === slug);
   if (!project) notFound();
   const nextProject =
-    projects[(projects.indexOf(project) + 1) % projects.length];
+    featuredProjects[
+      (featuredProjects.indexOf(project) + 1) % featuredProjects.length
+    ];
   return (
     <div className="case-page page-width">
       <Link className="line-link back-link" href="/#work">
@@ -95,6 +97,20 @@ export default async function ProjectPage({ params }: Props) {
           </div>
           <figcaption>Relay · account sign-in</figcaption>
         </figure>
+      ) : project.visual === "judge" ? (
+        <figure className="case-visual">
+          <div className="project-preview judge-preview">
+            <Image
+              src="/images/ai-judge-arena.webp"
+              alt="PrompTrial's task field, two prompt editors, and Run Battle control"
+              width={1440}
+              height={900}
+              sizes="(max-width:700px) 100vw, 1200px"
+              priority
+            />
+          </div>
+          <figcaption>PrompTrial · prompt comparison interface</figcaption>
+        </figure>
       ) : project.visual === "fractol" ? (
         <ProjectRecording />
       ) : (
@@ -121,12 +137,13 @@ export default async function ProjectPage({ params }: Props) {
           ))}
         </div>
       </div>
-      {project.visual === "pitch" && (
+      {(project.visual === "pitch" || project.visual === "judge") && (
         <figure className="case-visual case-architecture">
-          <Architecture />
+          <Architecture kind={project.visual} />
           <figcaption>
-            The Next.js interface, Express API, and Prisma/PostgreSQL data
-            layer.
+            {project.visual === "judge"
+              ? "The Next.js interface polls the Express run API while candidate calls and the separate Judge progress."
+              : "The Next.js interface, Express API, and Prisma/PostgreSQL data layer."}
           </figcaption>
         </figure>
       )}

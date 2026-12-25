@@ -33,5 +33,11 @@
     "source": "Rendered frame of the adapted React Bits LiquidChrome-TS-TW component using the default Julia palette",
     "type": "Actual shader capture for reduced motion, disabled JavaScript, and unavailable WebGL",
     "license": "../../components/vendor/REACT-BITS-LICENSE.md"
+  },
+  "ai-judge-arena.webp": {
+    "source": "AI-Judge/web PrompTrial application",
+    "repository": "https://github.com/Nufestus/Ai-Judge",
+    "type": "Actual public interface screenshot, 2880 \u00d7 1800 (2\u00d7 capture)",
+    "capture": "Temporary copy of the provided source, initial empty form. No API key, model requests, fabricated outputs, or business data. Development indicators disabled by the application configuration."
   }
 }

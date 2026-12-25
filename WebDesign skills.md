@@ -115,7 +115,7 @@ Add further animation only when it improves feedback or comprehension. Prefer tr
 
 ## Project storytelling
 
-Project order: **PitchMate**, **AI Support Desk**, **AI-Judge**, **ft_irc**, **Inception**, **minishell**, then **Fract-ol**. Keep Fract-ol after ft_irc.
+Featured project order: **PitchMate**, **AI Support Desk**, **AI-Judge**, **ft_irc**, **minishell**, then **Fract-ol**. Keep Inception available as a case study outside the homepage grid; the larger applications already demonstrate container infrastructure. Keep Fract-ol after ft_irc.
 
 Lead with **PitchMate** in this portfolio. Explain the relationship between its Next.js/React interface, Express REST API, Prisma/PostgreSQL data model, and Docker environment. State Ahmed’s work on teams, memberships, invitations, and friendships across frontend and backend.
 

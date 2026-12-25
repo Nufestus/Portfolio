@@ -4,7 +4,7 @@ import { SectionHeading } from "@/components/section-heading";
 import { ProjectCard } from "@/components/project-card";
 import { Skills } from "@/components/skills";
 import { CopyEmail } from "@/components/contact-actions";
-import { projects } from "@/lib/projects";
+import { featuredProjects } from "@/lib/projects";
 
 export default function Home() {
   return (
@@ -57,7 +57,7 @@ export default function Home() {
       >
         <SectionHeading title="Projects" id="work-title" />
         <div className="project-grid">
-          {projects.map((project) => (
+          {featuredProjects.map((project) => (
             <ProjectCard key={project.slug} project={project} />
           ))}
         </div>

@@ -21,6 +21,7 @@ export const skillGroups = [
     icon: "ai",
     items: [
       "Gemini API",
+      "LLM orchestration",
       "RAG",
       "Document loading",
       "Tokenization",
